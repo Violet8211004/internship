@@ -1,0 +1,17 @@
+# GPU 完整版依赖（torch 由基础镜像提供，此处不重复安装）
+# 与项目根目录 requirements.txt 对齐，去掉 torch 行
+
+python-docx>=1.1.0
+pymupdf>=1.24.0
+jsonschema>=4.21.0
+openai>=1.30.0
+pydantic>=2.7.0
+transformers>=4.40.0
+peft>=0.11.0
+datasets>=2.19.0
+accelerate>=0.30.0
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+huggingface_hub>=0.23.0
+safetensors>=0.4.0

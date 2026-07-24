@@ -1,0 +1,63 @@
+# 报告抽取服务 — GPU LoRA 完整版
+#
+# 前置：宿主机已安装 NVIDIA 驱动 + NVIDIA Container Toolkit
+#   https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html
+#
+# 用法：
+#   cd report_extractor/deploy/lora-gpu
+#   cp .env.example .env
+#   # 按需修改 .env（基座模型本地路径、端口等）
+#   docker compose up -d --build
+#
+# 访问：http://服务器IP:8000/docs
+
+services:
+  report-extractor-gpu:
+    image: report-extractor:lora-gpu
+    build:
+      context: ../../..
+      dockerfile: report_extractor/deploy/lora-gpu/Dockerfile
+    container_name: report-extractor-lora-gpu
+    restart: unless-stopped
+    ports:
+      - "${HOST_PORT:-8000}:8000"
+    environment:
+      REPORT_EXTRACTOR_LORA_PRELOAD: "${REPORT_EXTRACTOR_LORA_PRELOAD:-1}"
+      REPORT_EXTRACTOR_LORA_MODEL_DIR: "${REPORT_EXTRACTOR_LORA_MODEL_DIR:-/app/models/lora_scenario_extractor}"
+      REPORT_EXTRACTOR_LORA_BASE_MODEL: "${REPORT_EXTRACTOR_LORA_BASE_MODEL:-}"
+      REPORT_EXTRACTOR_CORS_ORIGINS: "${REPORT_EXTRACTOR_CORS_ORIGINS:-*}"
+      HF_ENDPOINT: "${HF_ENDPOINT:-https://hf-mirror.com}"
+      HF_HUB_DISABLE_SYMLINKS_WARNING: "1"
+      # 将 HuggingFace 缓存持久化到挂载卷，避免每次重启重新下载基座
+      HF_HOME: "/root/.cache/huggingface"
+      TRANSFORMERS_CACHE: "/root/.cache/huggingface"
+    volumes:
+      # LoRA 适配器（含 adapter_config、tokenizer；需含 adapter_model.safetensors 或指向有效 checkpoint）
+      - ${LORA_ADAPTER_HOST_DIR:-../../models/lora_scenario_extractor}:/app/models/lora_scenario_extractor
+      # 可选：本地基座模型目录（推荐生产内网预下载，见 DEPLOY.md）
+      - ${BASE_MODEL_HOST_DIR:-../../models/base_model}:/app/models/base_model
+      - ../../data/outputs:/app/data/outputs
+      - ../../data/parsed:/app/data/parsed
+      - huggingface_cache:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; r=urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5); assert 'ok' in r.read().decode()",
+        ]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 180s
+
+volumes:
+  huggingface_cache:

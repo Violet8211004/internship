@@ -1,0 +1,72 @@
+# Nginx 反向代理示例（可选）
+# 适用：域名 / 80 端口 / 统一入口；后端仍是 Docker 内的 :8000
+#
+# 安装后用法示例：
+#   sudo cp nginx.conf.example /etc/nginx/sites-available/report-extractor
+#   sudo ln -s /etc/nginx/sites-available/report-extractor /etc/nginx/sites-enabled/
+#   sudo nginx -t && sudo systemctl reload nginx
+#
+# 请将 server_name 改成实际域名或服务器 IP。
+
+upstream report_extractor {
+    server 127.0.0.1:8000;
+    keepalive 16;
+}
+
+server {
+    listen 80;
+    server_name report-extractor.example.com;
+
+    # 上传报告可能较大
+    client_max_body_size 50m;
+
+    # rules 批量一般较快；若后续接 LoRA，请保持较长超时
+    proxy_connect_timeout 60s;
+    proxy_send_timeout 300s;
+    proxy_read_timeout 300s;
+
+    location / {
+        proxy_pass http://report_extractor;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header Connection "";
+    }
+
+    # 探活可被负载均衡 / 监控直接打
+    location /health {
+        proxy_pass http://report_extractor/health;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        access_log off;
+    }
+}
+
+# —— HTTPS（有证书时取消注释并填写路径）——
+# server {
+#     listen 443 ssl http2;
+#     server_name report-extractor.example.com;
+#
+#     ssl_certificate     /etc/nginx/ssl/fullchain.pem;
+#     ssl_certificate_key /etc/nginx/ssl/privkey.pem;
+#
+#     client_max_body_size 50m;
+#     proxy_read_timeout 300s;
+#
+#     location / {
+#         proxy_pass http://report_extractor;
+#         proxy_http_version 1.1;
+#         proxy_set_header Host $host;
+#         proxy_set_header X-Real-IP $remote_addr;
+#         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+#         proxy_set_header X-Forwarded-Proto $scheme;
+#     }
+# }
+#
+# server {
+#     listen 80;
+#     server_name report-extractor.example.com;
+#     return 301 https://$host$request_uri;
+# }

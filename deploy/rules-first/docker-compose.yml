@@ -1,0 +1,42 @@
+# 报告抽取服务 — rules 先上线
+#
+# 用法（在任意目录均可，推荐在本文件所在目录）：
+#   cd report_extractor/deploy/rules-first
+#   docker compose up -d --build
+#
+# 访问：
+#   http://服务器IP:8000/docs
+#   http://服务器IP:8000/health
+
+services:
+  report-extractor:
+    image: report-extractor:rules
+    build:
+      # 仓库根目录 internship5.23（含 scenario_mini.json 与 report_extractor/）
+      context: ../../..
+      dockerfile: report_extractor/deploy/rules-first/Dockerfile
+    container_name: report-extractor-rules
+    restart: unless-stopped
+    ports:
+      - "${HOST_PORT:-8000}:8000"
+    environment:
+      # 明确不预加载 LoRA（本镜像为 CPU / rules 优先）
+      REPORT_EXTRACTOR_LORA_PRELOAD: "0"
+      REPORT_EXTRACTOR_CORS_ORIGINS: ${REPORT_EXTRACTOR_CORS_ORIGINS:-*}
+      # 如需覆盖，可在同目录创建 .env（参考 .env.example），Compose 会自动加载 HOST_PORT 等
+    volumes:
+      # 抽取结果与解析文本持久化到宿主机
+      - ../../data/outputs:/app/data/outputs
+      - ../../data/parsed:/app/data/parsed
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s

@@ -1,0 +1,11 @@
+# rules 先上线：轻量依赖（不含 torch / transformers / peft）
+# 用于 CPU 服务器 Docker 部署，仅保证 rules 模式可用。
+# 完整依赖见项目根目录 requirements.txt（含 LoRA）。
+
+python-docx>=1.1.0
+pymupdf>=1.24.0
+jsonschema>=4.21.0
+pydantic>=2.7.0
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9

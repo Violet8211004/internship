@@ -1,0 +1,29 @@
+# 离线部署用 Compose（方式 B：rules-first CPU 版）
+#
+# 由 pack-rules 脚本复制到离线包根目录为 docker-compose.yml
+
+services:
+  report-extractor:
+    image: report-extractor:rules
+    container_name: report-extractor-rules
+    restart: unless-stopped
+    ports:
+      - "${HOST_PORT:-8000}:8000"
+    environment:
+      REPORT_EXTRACTOR_LORA_PRELOAD: "0"
+      REPORT_EXTRACTOR_CORS_ORIGINS: ${REPORT_EXTRACTOR_CORS_ORIGINS:-*}
+    volumes:
+      - ${DATA_OUTPUTS_DIR:-./data/outputs}:/app/data/outputs
+      - ${DATA_PARSED_DIR:-./data/parsed}:/app/data/parsed
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
