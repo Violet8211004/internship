@@ -1,0 +1,120 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "电网应急处置报告结构化数据",
+  "type": "object",
+  "required": [
+    "report_meta",
+    "disaster_overview",
+    "disaster_development_process",
+    "grid_impact",
+    "disaster_disposal_overview",
+    "disaster_disposal_details",
+    "shortcomings_and_suggestions",
+    "meteorological_warning_info"
+  ],
+  "properties": {
+    "report_meta": {
+      "type": "object",
+      "properties": {
+        "report_id": { "type": ["string", "null"] },
+        "report_name": { "type": ["string", "null"] },
+        "version": { "type": ["string", "null"] },
+        "compilation_unit": { "type": ["string", "null"] },
+        "report_date": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "file_number": { "type": ["string", "null"] },
+        "scenario_id": { "type": ["string", "null"] },
+        "responsible_unit": { "type": ["string", "null"] }
+      }
+    },
+    "disaster_overview": {
+      "type": "object",
+      "properties": {
+        "disaster_name": { "type": ["string", "null"] },
+        "disaster_type": { "type": ["string", "null"] },
+        "affected_areas": { "type": "array", "items": { "type": "string" } },
+        "summary": { "type": ["string", "null"] }
+      }
+    },
+    "disaster_development_process": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "phase_name": { "type": ["string", "null"] },
+          "time_range": { "type": ["string", "null"] },
+          "start_time": { "type": ["string", "null"] },
+          "end_time": { "type": ["string", "null"] },
+          "meteorological_evolution": { "type": ["string", "null"] },
+          "grid_status_evolution": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "grid_impact": {
+      "type": "object",
+      "properties": {
+        "main_grid_facilities": { "type": ["string", "null"] },
+        "distribution_facilities": { "type": ["string", "null"] },
+        "load_impact": { "type": ["string", "null"] },
+        "damaged_facilities": { "type": "array" },
+        "damaged_lines": { "type": "array" },
+        "user_load_impact": { "type": ["object", "null"] }
+      }
+    },
+    "disaster_disposal_overview": {
+      "type": "object",
+      "properties": {
+        "emergency_response_level": { "type": ["string", "null"] },
+        "response_start_time": { "type": ["string", "null"] },
+        "response_end_time": { "type": ["string", "null"] },
+        "resource_summary": { "type": ["string", "null"] },
+        "disposal_summary_statement": { "type": ["string", "null"] }
+      }
+    },
+    "disaster_disposal_details": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "action_index": { "type": ["integer", "null"] },
+          "action_title": { "type": ["string", "null"] },
+          "squad_name": { "type": ["string", "null"] },
+          "members_count": { "type": ["integer", "null"] },
+          "execution_location": { "type": ["string", "null"] },
+          "task_description": { "type": ["string", "null"] },
+          "restoration_timestamp": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "shortcomings_and_suggestions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "serial_number": { "type": ["integer", "null"] },
+          "core_issue": { "type": ["string", "null"] },
+          "factual_description": { "type": ["string", "null"] },
+          "improvement_suggestion": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "meteorological_warning_info": {
+      "type": "object",
+      "properties": {
+        "agency_source": { "type": ["string", "null"] },
+        "coverage_areas": { "type": "array", "items": { "type": "string" } },
+        "warning_nodes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "time": { "type": ["string", "null"] },
+              "warning_type": { "type": ["string", "null"] },
+              "intensity_level": { "type": ["string", "null"] },
+              "grid_linkage_action": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}

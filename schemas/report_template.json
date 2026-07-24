@@ -1,0 +1,41 @@
+{
+  "report_meta": {
+    "report_id": null,
+    "report_name": null,
+    "version": null,
+    "compilation_unit": null,
+    "report_date": null,
+    "file_number": null,
+    "scenario_id": null,
+    "responsible_unit": null
+  },
+  "disaster_overview": {
+    "disaster_name": null,
+    "disaster_type": null,
+    "affected_areas": [],
+    "summary": null
+  },
+  "disaster_development_process": [],
+  "grid_impact": {
+    "main_grid_facilities": null,
+    "distribution_facilities": null,
+    "load_impact": null,
+    "damaged_facilities": [],
+    "damaged_lines": [],
+    "user_load_impact": null
+  },
+  "disaster_disposal_overview": {
+    "emergency_response_level": null,
+    "response_start_time": null,
+    "response_end_time": null,
+    "resource_summary": null,
+    "disposal_summary_statement": null
+  },
+  "disaster_disposal_details": [],
+  "shortcomings_and_suggestions": [],
+  "meteorological_warning_info": {
+    "agency_source": null,
+    "coverage_areas": [],
+    "warning_nodes": []
+  }
+}

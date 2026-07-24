@@ -1,0 +1,106 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "电网应急抢修工作日志结构化数据",
+  "type": "object",
+  "required": [
+    "document_type",
+    "log_meta",
+    "disaster_summary",
+    "phases",
+    "appendix"
+  ],
+  "properties": {
+    "document_type": {
+      "type": "string",
+      "const": "work_log"
+    },
+    "log_meta": {
+      "type": "object",
+      "properties": {
+        "organization": { "type": ["string", "null"] },
+        "log_title": { "type": ["string", "null"] },
+        "log_period": { "type": ["string", "null"] },
+        "log_period_start": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "log_period_end": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "recording_unit": { "type": ["string", "null"] },
+        "duty_officer": { "type": ["string", "null"] },
+        "log_id": { "type": ["string", "null"] },
+        "security_level": { "type": ["string", "null"] },
+        "recorder": { "type": ["string", "null"] },
+        "archive_date": { "type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+      }
+    },
+    "disaster_summary": {
+      "type": "object",
+      "properties": {
+        "disaster_name": { "type": ["string", "null"] },
+        "disaster_type": { "type": ["string", "null"] },
+        "summary": { "type": ["string", "null"] },
+        "key_statistics": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "indicator": { "type": ["string", "null"] },
+              "value": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "phases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "phase_index": { "type": ["integer", "null"] },
+          "phase_name": { "type": ["string", "null"] },
+          "time_range": { "type": ["string", "null"] },
+          "context_note": { "type": ["string", "null"] },
+          "entries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "entry_index": { "type": ["integer", "null"] },
+                "timestamp_text": { "type": ["string", "null"] },
+                "timestamp": { "type": ["string", "null"] },
+                "title": { "type": ["string", "null"] },
+                "personnel_deployed": { "type": ["string", "null"] },
+                "equipment_deployed": { "type": ["string", "null"] },
+                "content": { "type": ["string", "null"] },
+                "is_daily_summary": { "type": ["boolean", "null"] }
+              }
+            }
+          }
+        }
+      }
+    },
+    "appendix": {
+      "type": "object",
+      "properties": {
+        "statistics_summary": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "indicator": { "type": ["string", "null"] },
+              "value": { "type": ["string", "null"] }
+            }
+          }
+        },
+        "lessons_learned": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "serial_number": { "type": ["integer", "null"] },
+              "issue": { "type": ["string", "null"] },
+              "suggestion": { "type": ["string", "null"] }
+            }
+          }
+        }
+      }
+    }
+  }
+}
