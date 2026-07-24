@@ -1,0 +1,187 @@
+{
+  "scenario_basic_description": {
+    "scenario_id": "18",
+    "scenario_name": "2025 年迎峰度夏安全生产值班暨应急工作日报",
+    "simulation_start_time": null,
+    "simulation_end_time": null,
+    "description": "7 月8 日，公司电网运行正常，电力建设、供电服务、网络 与信息系统运行正常，安全生产形势总体平稳。 1. 8 日，浙江、福建公司受第4 号台风“丹娜丝”影响，共 有28 条10 千伏线路（福建22、浙江6）停运，影响399 个台区、 2.44 万用户（福建1.23 万、浙江1.21 万）。截至9 日7 时，浙 江公司全部恢复供电，福建公司还剩4 条10 千伏线路、57 个台 区、1067 户用户正在抢修。 2. 8 日，公司系统共启动预警响应868 项（总部2 项、省公 司12 项、地市公司168 项、县公司686 项），涉及台风、暴雨 等灾害；公司系统共有应急响应68 项（省公司1 项、地市公司 10 项、县公司57 项），涉及台风、防汛应急响应。",
+    "creation_time": "2025-07-09T08:00:00",
+    "scenario_type": "应急工作日报",
+    "disaster_name": "台风丹娜丝",
+    "disaster_type": "台风",
+    "disaster_start_time": null,
+    "disaster_end_time": null,
+    "affected_areas": [
+      "福建省"
+    ],
+    "creator": "公司迎峰度夏安全生产值班室",
+    "version": null
+  },
+  "meteorological_information": {
+    "overview": {
+      "meteorological_file_count": null,
+      "meteorological_file_span": null,
+      "meteorological_file_time_start": "2025-07-08T06:00:00",
+      "meteorological_file_time_end": "2025-07-09T06:00:00",
+      "meteorological_file_coverage": [],
+      "meteorological_file_description": "台风：8 日6 时至9 日6 时，中央气象台发布台风蓝色预警。；暴雨：8 日6 时至9 日6 时，中央气象台发布暴雨黄色预警。；高温：8 日6 时至18 时，中央气象台发布高温黄色预警；18；山洪灾害：8 日18 时，水利部和中国气象局联合发布橙色山；地质灾害：8 日18 时，自然资源部与中国气象局联合发布地"
+    },
+    "meteorological_files_info": []
+  },
+  "lighting_points": [],
+  "entities": {
+    "squads": [
+      {
+        "squad_id": null,
+        "squad_name": "公司系统预警响应值守力量",
+        "squad_type": "保电小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 28021,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      }
+    ],
+    "grid_facilities": [],
+    "enterprises": [
+      {
+        "enterprise_id": null,
+        "enterprise_name": "公司迎峰度夏安全生产值班室",
+        "enterprise_type": null,
+        "enterprise_level": null,
+        "responsible_region": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "subordinate_squads": {
+          "assess": [],
+          "repair": [],
+          "comm": [],
+          "passage": [],
+          "ensure": [],
+          "lighting": [],
+          "materials": []
+        },
+        "entity_dll": null,
+        "model_name": null,
+        "prepared_resources": {
+          "repair_teams": null,
+          "assess_teams": null,
+          "comm_teams": null,
+          "passage_teams": null,
+          "lighting_teams": null,
+          "ensure_teams": null,
+          "materials_teams": null
+        },
+        "enterprise_des": "7 月8 日，公司电网运行正常，电力建设、供电服务、网络 与信息系统运行正常，安全生产形势总体平稳。",
+        "equipment": []
+      }
+    ],
+    "warehouses": [],
+    "comm_stations": [],
+    "users": [],
+    "grid_line": [
+      {
+        "grid_line_id": null,
+        "grid_line_name": "河南500 千伏邵迟Ⅱ线故障跳闸",
+        "grid_line_type": "transmission_line",
+        "voltage_level": "500kV",
+        "location_info": {
+          "name": "500 - 2 - 千伏邵迟Ⅱ线（邵陵-迟营）A 相故障跳闸，约200ms 后，C 相故 障，直接三跳。故障造成±800 千伏青豫直流双极高端换流器各 发生",
+          "coordinates": null
+        },
+        "entity_dll": null,
+        "model_name": null,
+        "fault_records": [
+          {
+            "fault_type": null,
+            "fault_name": "河南500 千伏邵迟Ⅱ线故障跳闸",
+            "fault_description": "500 - 2 - 千伏邵迟Ⅱ线（邵陵-迟营）A 相故障跳闸，约200ms 后，C 相故 障，直接三跳。故障造成±800 千伏青豫直流双极高端换流器各 发生2 次、双极低端换流器各发生1 次换相失败。17 时2 分，线 路试送成功。",
+            "fault_time": "2025-08-14T00:00:00",
+            "fault_location": null
+          }
+        ],
+        "initial_status": null,
+        "related_facility_ids": [],
+        "related_user_ids": []
+      },
+      {
+        "grid_line_id": null,
+        "grid_line_name": "江西500 千伏丰富Ⅱ线故障跳闸",
+        "grid_line_type": "transmission_line",
+        "voltage_level": "500kV",
+        "location_info": {
+          "name": "500 千伏丰富Ⅱ线（丰城二期电厂-富广）B 相故障跳闸，重合成功。 故障造成±800 千伏雅湖直流双极低端换流器各发生1 次换相失败。",
+          "coordinates": null
+        },
+        "entity_dll": null,
+        "model_name": null,
+        "fault_records": [
+          {
+            "fault_type": null,
+            "fault_name": "江西500 千伏丰富Ⅱ线故障跳闸",
+            "fault_description": "500 千伏丰富Ⅱ线（丰城二期电厂-富广）B 相故障跳闸，重合成功。 故障造成±800 千伏雅湖直流双极低端换流器各发生1 次换相失败。",
+            "fault_time": "2025-08-14T00:00:00",
+            "fault_location": null
+          }
+        ],
+        "initial_status": null,
+        "related_facility_ids": [],
+        "related_user_ids": []
+      },
+      {
+        "grid_line_id": null,
+        "grid_line_name": "新疆500 千伏园天I 线紧急停运",
+        "grid_line_type": "transmission_line",
+        "voltage_level": "500kV",
+        "location_info": {
+          "name": "±800 千伏天中直流送端500 千伏园天I 线（花园电厂-天山）因天山 侧A 相出线管母严重漏气，气室压力持续下降，紧急停运。停运 前，±800 千伏天中直流",
+          "coordinates": null
+        },
+        "entity_dll": null,
+        "model_name": null,
+        "fault_records": [
+          {
+            "fault_type": null,
+            "fault_name": "新疆500 千伏园天I 线紧急停运",
+            "fault_description": "±800 千伏天中直流送端500 千伏园天I 线（花园电厂-天山）因天山 侧A 相出线管母严重漏气，气室压力持续下降，紧急停运。停运 前，±800 千伏天中直流功率降至570 万千瓦。",
+            "fault_time": "2025-08-23T00:00:00",
+            "fault_location": null
+          }
+        ],
+        "initial_status": null,
+        "related_facility_ids": [],
+        "related_user_ids": []
+      }
+    ]
+  },
+  "roaddata": {
+    "road_network": [],
+    "road_file_path": null,
+    "road_file_type": null,
+    "road_file_description": null,
+    "road_segments": [],
+    "road_faults": []
+  },
+  "global_env_models": {
+    "comm_environment_model": null,
+    "road_passability_model": null,
+    "equipment_capability_model": null,
+    "personnel_capability_model": null
+  }
+}

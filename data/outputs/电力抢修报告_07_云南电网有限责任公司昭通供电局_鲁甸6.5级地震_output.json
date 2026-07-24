@@ -1,0 +1,167 @@
+{
+  "scenario_basic_description": {
+    "scenario_id": null,
+    "scenario_name": "云南电网有限责任公司昭通供电局\"8·3\"鲁甸6.5级地震灾害电网应急处置与抢修恢复工作报告",
+    "simulation_start_time": "2014-08-03T16:30:00",
+    "simulation_end_time": "2014-08-13T23:59:00",
+    "description": "2014年8月3日16时30分，云南省昭通市鲁甸县龙头山镇发生6.5级地震，震源深度12公里，是云南省14年来震级最高的一次地震。地震导致昭通地区110千伏线路跳闸1条、10千伏线路跳闸15条、35千伏变电站停运3座，累计影响10个乡镇38,412户居民用电中断。震后2小时（18时30分），鲁甸县城恢复正常供电。但由于震中龙头山镇道路完全中断，电力抢修人员不得不每人一个背篓，徒步35公里背运发电机和抢修物资进入灾区。累计投入应急人员15,443人次、应急车辆2,089台次。至8月13日20时30分，最后2条10千伏分支线送电成功，供电覆盖率100%，电网全面恢复到震前水平。李克强总理视察灾区时表扬：\"及时把电通到受灾最重的震中乡镇，很了不起。\"",
+    "creation_time": "2014-08-18T00:00:00",
+    "scenario_type": null,
+    "disaster_name": null,
+    "disaster_type": "地震",
+    "disaster_start_time": "2014-08-03T16:30:00",
+    "disaster_end_time": "2014-08-13T23:59:00",
+    "affected_areas": [
+      "云南省昭通市鲁甸县",
+      "鲁甸县"
+    ],
+    "creator": "云南电网有限责任公司安全监察部 / 生产指挥中心",
+    "version": null
+  },
+  "meteorological_information": {
+    "overview": {
+      "meteorological_file_count": null,
+      "meteorological_file_span": null,
+      "meteorological_file_time_start": "2014-08-03T16:30:00",
+      "meteorological_file_time_end": "2014-08-08T00:00:00",
+      "meteorological_file_coverage": [
+        "鲁甸县",
+        "南方电网总部在广州",
+        "云南省昭通市鲁甸县"
+      ],
+      "meteorological_file_description": null
+    },
+    "meteorological_files_info": []
+  },
+  "lighting_points": [],
+  "entities": {
+    "squads": [
+      {
+        "squad_id": null,
+        "squad_name": "龙头山镇35kV变电站恢复送电与震中灾民安置点临时供电任务",
+        "squad_type": "抢修小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": "鲁甸县龙头山镇（震中）35kV变电站及灾民安置点",
+          "coordinates": null
+        },
+        "members_count": 53,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "巧家县及鲁甸县偏远山村配电网抢修恢复任务",
+        "squad_type": "抢修小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": "巧家县包谷垴乡及鲁甸县火德红镇等偏远山村",
+          "coordinates": null
+        },
+        "members_count": 200,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "鲁甸县人民医院及灾区应急指挥中心电力保障任务",
+        "squad_type": "保电小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": "鲁甸县人民医院及县抗震救灾指挥中心",
+          "coordinates": null
+        },
+        "members_count": 10,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      }
+    ],
+    "grid_facilities": [],
+    "enterprises": [
+      {
+        "enterprise_id": null,
+        "enterprise_name": "云南电网有限责任公司安全监察部 / 生产指挥中心",
+        "enterprise_type": null,
+        "enterprise_level": null,
+        "responsible_region": null,
+        "location_info": {
+          "name": "云南电网有限责任公司鲁甸抗震救灾指挥部",
+          "coordinates": null
+        },
+        "subordinate_squads": {
+          "assess": [],
+          "repair": [],
+          "comm": [],
+          "passage": [],
+          "ensure": [],
+          "lighting": [],
+          "materials": []
+        },
+        "entity_dll": null,
+        "model_name": null,
+        "prepared_resources": {
+          "repair_teams": null,
+          "assess_teams": null,
+          "comm_teams": null,
+          "passage_teams": null,
+          "lighting_teams": null,
+          "ensure_teams": null,
+          "materials_teams": null
+        },
+        "enterprise_des": "震后，云南电网公司和昭通供电局立即启动破坏性地震I级应急响应，成立应急指挥部。",
+        "equipment": []
+      }
+    ],
+    "warehouses": [],
+    "comm_stations": [],
+    "users": [],
+    "grid_line": []
+  },
+  "roaddata": {
+    "road_network": [],
+    "road_file_path": null,
+    "road_file_type": null,
+    "road_file_description": null,
+    "road_segments": [],
+    "road_faults": []
+  },
+  "global_env_models": {
+    "comm_environment_model": null,
+    "road_passability_model": null,
+    "equipment_capability_model": null,
+    "personnel_capability_model": null
+  }
+}

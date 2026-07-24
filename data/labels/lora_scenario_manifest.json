@@ -1,0 +1,173 @@
+[
+  {
+    "file": "2025年7月9日第18期日报_parsed.txt",
+    "document_type": "daily_report",
+    "sample_count": 4,
+    "sections": [
+      "scenario_basic_description",
+      "meteorological_information",
+      "entities_grid_line",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "SGCC-R-0001_parsed.txt",
+    "document_type": "repair_report",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "meteorological_information",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "SGCC-R-0002_parsed.txt",
+    "document_type": "repair_report",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "meteorological_information",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "SGCC-R-0003_parsed.txt",
+    "document_type": "repair_report",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "meteorological_information",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "工作日志_01_湖南省电力公司郴州电业局_2008冰灾_parsed.txt",
+    "document_type": "work_log",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "entities_squads",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "工作日志_02_福建省电力有限公司宁德电业局_2006台风桑美_parsed.txt",
+    "document_type": "work_log",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "entities_squads",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "工作日志_03_国网浙江省电力有限公司宁波供电公司_2013台风菲特_parsed.txt",
+    "document_type": "work_log",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "entities_squads",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "工作日志_04_国网河南省电力公司郑州供电公司_2021郑州暴雨_parsed.txt",
+    "document_type": "work_log",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "entities_squads",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "工作日志_05_贵州电网公司_2008凝冻冰灾_parsed.txt",
+    "document_type": "work_log",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "entities_squads",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "广西多地洪涝灾害严重 电网铁军迅疾出动 - 中国南方电网_parsed.txt",
+    "document_type": "repair_report",
+    "sample_count": 2,
+    "sections": [
+      "scenario_basic_description",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "整合梳理_parsed.txt",
+    "document_type": "briefing_compilation",
+    "sample_count": 4,
+    "sections": [
+      "scenario_basic_description",
+      "meteorological_information",
+      "entities_enterprises",
+      "entities_grid_line"
+    ]
+  },
+  {
+    "file": "测试报告_parsed.txt",
+    "document_type": "repair_report",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "meteorological_information",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "电力抢修报告_02_四川省电力公司_汶川8.0级特大地震_parsed.txt",
+    "document_type": "repair_report",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "meteorological_information",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "电力抢修报告_04_国网浙江省电力有限公司台州供电公司_超强台风利奇马_parsed.txt",
+    "document_type": "repair_report",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "meteorological_information",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "电力抢修报告_06_甘肃省电力公司甘南供电公司_舟曲特大泥石流_parsed.txt",
+    "document_type": "repair_report",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "meteorological_information",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "电力抢修报告_07_云南电网有限责任公司昭通供电局_鲁甸6.5级地震_parsed.txt",
+    "document_type": "repair_report",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "meteorological_information",
+      "entities_enterprises"
+    ]
+  },
+  {
+    "file": "电力抢修报告_09_国网福建省电力有限公司厦门供电公司_超强台风莫兰蒂_parsed.txt",
+    "document_type": "repair_report",
+    "sample_count": 3,
+    "sections": [
+      "scenario_basic_description",
+      "meteorological_information",
+      "entities_enterprises"
+    ]
+  }
+]

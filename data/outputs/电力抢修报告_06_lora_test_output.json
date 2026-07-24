@@ -1,0 +1,250 @@
+{
+  "report_meta": {
+    "report_id": "null",
+    "facility_id": "null",
+    "date": "2010-08-20T00:00:00Z",
+    "content": {
+      "事故发生时间": "2010年8月7日",
+      "地点": "甘肃舟曲",
+      "事件类型": "特大泥石流灾害"
+    }
+  },
+  "disaster_overview": {
+    "report_id": "null",
+    "facility_id": "null",
+    "coordinates": null,
+    "date": "2010-08-07T00:00:00Z",
+    "time": "2010-08-07T04:30:00Z",
+    "location": {
+      "name": "甘肃省甘南藏族自治州舟曲县",
+      "latitude": "39.9055",
+      "longitude": "-102.09"
+    },
+    "people": [
+      {
+        "name": "国家电网公司",
+        "number": "null",
+        "type": "null",
+        "status": "null"
+      }
+    ],
+    "equipment": [
+      {
+        "name": "变电台区",
+        "number": "null",
+        "type": "null",
+        "status": "null"
+      }
+    ]
+  },
+  "disaster_development_process": {
+    "report_id": "null",
+    "facility_id": "null",
+    "coordinates": null,
+    "time_period": {
+      "start_time": "2021-08-07T22:00:00Z",
+      "end_time": "2021-08-08T08:00:00Z"
+    },
+    "location": {
+      "name": "舟曲县",
+      "latitude": null,
+      "longitude": null
+    },
+    "weather": {
+      "date": "2021-08-07",
+      "temperature": null,
+      "precipitation": null
+    },
+    "power_status": {
+      "water_level": "high",
+      "electricity_supply": "limited"
+    }
+  },
+  "grid_impact": {
+    "report_id": "null",
+    "facility_id": "null",
+    "date": "2021-09-29T00:00:00Z",
+    "time": "null",
+    "location": {
+      "name": "甘肃舟曲",
+      "type": "城市"
+    },
+    "damage": [
+      {
+        "category": "主网设施",
+        "affected_area": "2条10千伏和1条6千伏线路",
+        "affected_power": "1条10千伏和1条6千伏线路停运",
+        "loss_load": "12,100千瓦"
+      },
+      {
+        "category": "配网设备",
+        "affected_area": "大量配电变压器和低压线路",
+        "affected_power": "全县57个变压器中25个受损无法运行",
+        "affected_power_loss": "25%"
+      }
+    ],
+    "people_lost": [
+      {
+        "name": "舟曲县电力公司",
+        "number": "4名职工失踪，4名职工家属遇难"
+      }
+    ]
+  },
+  "disaster_disposal_overview": {
+    "report_id": "无",
+    "facility_id": "无",
+    "date": "2021-08-09T00:00:00Z",
+    "time": "2021-08-09T12:40:00Z",
+    "location": {
+      "name": "舟曲",
+      "type": "县"
+    },
+    "personnel": [
+      {
+        "name": "国家电网公司",
+        "number": "无",
+        "position": "组长"
+      },
+      {
+        "name": "甘肃省电力公司",
+        "number": "无",
+        "position": "组长"
+      },
+      {
+        "name": "甘南供电公司",
+        "number": "无",
+        "position": "组长"
+      }
+    ],
+    "equipment": [
+      {
+        "name": "发电车",
+        "number": "无",
+        "capacity": "无"
+      },
+      {
+        "name": "抢修物资",
+        "number": "无",
+        "quantity": "无"
+      },
+      {
+        "name": "发电车",
+        "number": "无",
+        "capacity": "无"
+      },
+      {
+        "name": "发电机",
+        "number": "无",
+        "capacity": "无"
+      },
+      {
+        "name": "抢修车辆",
+        "number": "无",
+        "capacity": "无"
+      }
+    ]
+  },
+  "disaster_disposal_details": {
+    "report_id": "null",
+    "facility_id": "null",
+    "coordinates": null,
+    "timestamp": "2023-09-10T00:00:00Z",
+    "location": {
+      "name": "舟曲县",
+      "latitude": "36.9855",
+      "longitude": "-101.4667"
+    },
+    "action": [
+      {
+        "id": "null",
+        "type": "null",
+        "description": "甘南供电公司抢修队(40人)联合兰州供电公司支援队(30人)",
+        "date": "2023-08-10"
+      },
+      {
+        "id": "null",
+        "type": "null",
+        "description": "甘南供电公司农电部(60人)联合定西、天水供电公司支援队(80人)",
+        "date": "2023-08-10"
+      }
+    ],
+    "details": [
+      {
+        "id": "null",
+        "type": "null",
+        "description": "三眼峪泥石流是此次灾害中破坏力最大的一股泥石流，冲击区内大量民房被掩埋或冲毁，低压配电线路全部被裹挟的巨石和淤泥摧毁。",
+        "date": "2023-08-10"
+      },
+      {
+        "id": "null",
+        "type": "null",
+        "description": "甘南供电公司抢修队和兰州供电公司支援队70余人在泥石流堆积物上架设新的临时低压线路。",
+        "date": "2023-08-10"
+      },
+      {
+        "id": "null",
+        "type": "null",
+        "description": "三眼峪灾民临时安置点和医疗救援点的临时供电线路全部架设完成，为后续救援工作提供了必需的电力保障。",
+        "date": "2023-08-10"
+      },
+      {
+        "id": "null",
+        "type": "null",
+        "description": "甘南供电公司农电部和定西、天水支援队140人分为10个小组，采用'分片包干'的方式对每个乡镇的受损台区进行抢修。",
+        "date": "2023-08-10"
+      },
+      {
+        "id": "null",
+        "type": "null",
+        "description": "8月8日凌晨，舟曲县人民医院因泥石流导致外部供电中断，自备发电机燃油仅够数小时使用。",
+        "date": "2023-08-08"
+      },
+      {
+        "id": "null",
+        "type": "null",
+        "description": "甘南供电公司营销部15人分为5组，携带5台应急发电车和12台便携式发电机，在泥石流堆积物上艰难行进。",
+        "date": "2023-08-08"
+      },
+      {
+        "id": "null",
+        "type": "null",
+        "description": "8月8日下午，人民医院恢复应急供电，手术室和急救设备恢复正常运行。",
+        "date": "2023-08-08"
+      }
+    ]
+  },
+  "shortcomings_and_suggestions": {
+    "不足与建议": {
+      "地点": "西边",
+      "问题": "西部偏远地区应急物资和抢修力量储备不足",
+      "措施": "在西部地质灾害高发区的县供电公司预先储备应急发电车、便携式发电机和常用抢修备品备件，缩短灾害发生后的响应时间"
+    }
+  },
+  "meteorological_warning_info": {
+    "report_id": "2010-08-20",
+    "facility_id": "null",
+    "coordinate": null,
+    "time_unit": "ISO 8601",
+    "timestamp": "2010-08-20T00:00:00Z",
+    "location": {
+      "name": "甘南州",
+      "code": "null"
+    },
+    "description": "甘肃省政府发布《关于开展重大自然灾害救援和恢复重建工作的通知》,要求国家电网公司做好抗震救灾工作。",
+    "issue_type": "自然灾害",
+    "response_time": "8小时",
+    "response_level": "启动地质灾害Ⅰ级应急响应",
+    "response_details": [
+      {
+        "date": "2010年8月8日",
+        "time": "08:00",
+        "details": "国家电网公司成立三级抢修指挥部，兰州、白银、定西、天水、陇南等周边供电公司应急队伍紧急驰援。"
+      }
+    ],
+    "cause": "自然灾害",
+    "impact": "影响范围广，需迅速响应",
+    "resolution": "已启动地质灾害Ⅰ级应急响应",
+    "action_taken": "启动地质灾害Ⅰ级应急响应",
+    "additional_info": "国家电网公司成立三级抢修指挥部，兰州、白银、定西、天水、陇南等周边供电公司应急队伍紧急驰援。"
+  }
+}

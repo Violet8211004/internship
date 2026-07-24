@@ -1,0 +1,45 @@
+{
+  "report": "SGCC-R-0001.docx",
+  "section": "report_meta",
+  "rules": {
+    "report_meta": {
+      "report_id": null,
+      "report_name": "临江市供电公司电网应急处置与抢修恢复工作报告报告编号：SGCC-R-0001",
+      "version": null,
+      "compilation_unit": null,
+      "report_date": null,
+      "file_number": null,
+      "scenario_id": null,
+      "responsible_unit": null
+    }
+  },
+  "lora": {
+    "report_meta": {
+      "report_id": "SGCC-R-0001",
+      "facility_id": null,
+      "coordinate": null,
+      "equipment_number": null,
+      "structure_info": {
+        "grid_type": "变电站",
+        "power_capacity": "8.5万千瓦"
+      },
+      "time_period": "2022年9月1日至2022年9月10日",
+      "rescue_operations": [
+        {
+          "operation_time": "2022年9月1日",
+          "rescue_area": "临江市",
+          "rescue_team": "临江供电所",
+          "rescue_location": "临江市某变电站"
+        },
+        {
+          "operation_time": "2022年9月2日",
+          "rescue_area": "临江市",
+          "rescue_team": "临江供电所",
+          "rescue_location": "临江市某变电站"
+        }
+      ],
+      "response_status": "已全面启动",
+      "response_reason": null
+    }
+  }
+}

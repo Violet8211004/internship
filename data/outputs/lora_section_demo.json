@@ -1,0 +1,48 @@
+{
+  "report": "电力抢修报告_02_四川省电力公司_汶川8.0级特大地震.docx",
+  "section": "report_meta",
+  "rules": {
+    "report_meta": {
+      "report_id": null,
+      "report_name": "四川省电力公司\"5·12\"汶川8.0级特大地震电网应急处置与抢修恢复工作报告",
+      "version": null,
+      "compilation_unit": "四川省电力公司安全监察部 / 生产指挥中心",
+      "report_date": "2008-05-30",
+      "file_number": null,
+      "scenario_id": null,
+      "responsible_unit": "四川省电力公司抗震救灾指挥部"
+    }
+  },
+  "lora": {
+    "report_meta": {
+      "report_id": "null",
+      "facility_id": "null",
+      "date": "2008-05-30T00:00:00Z",
+      "content": {
+        "time_unit": "ISO 8601",
+        "time_format": "%Y-%m-%d %H:%M:%S"
+      },
+      "reason": "无",
+      "issue": "无",
+      "solution": "无",
+      "location": "无",
+      "equipment": {
+        "facility_id": "null",
+        "equipment_id": "null",
+        "name": "null",
+        "type": "null",
+        "status": "null",
+        "capacity": "null",
+        "power": "null",
+        "temperature": "null",
+        "humidity": "null",
+        "wind_speed": "null",
+        "wind_direction": "null",
+        "latitude": "null",
+        "longitude": "null",
+        "altitude": "null",
+        "coordinates": "null"
+      }
+    }
+  }
+}

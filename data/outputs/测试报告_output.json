@@ -1,0 +1,90 @@
+{
+  "scenario_basic_description": {
+    "scenario_id": null,
+    "scenario_name": null,
+    "simulation_start_time": null,
+    "simulation_end_time": null,
+    "description": "2026年5月12日至14日，江城市遭遇特大暴雨引发严重洪涝灾害。本次灾害累积降雨量大、内涝退水缓慢、次生滑坡频发，导致江城电网设施受到严重威胁。灾情发生后，江城供电公司迅速进入战时状态，累计出动抢修人员2450人次，全力开展电网防汛阻击战与退水复电攻坚战。截至5月15日18时，所有受损骨干线路及变电站全面恢复运行，实现了“零人身伤亡、主网零事故、重要用户零断电”的总体目标。",
+    "creation_time": "2026-05-19T00:00:00",
+    "scenario_type": null,
+    "disaster_name": "5·12洪涝",
+    "disaster_type": "暴雨洪涝",
+    "disaster_start_time": null,
+    "disaster_end_time": null,
+    "affected_areas": [],
+    "creator": "电力安全监察部 / 生产指挥中心文件版本：应急评定 V2.0报告日期：2026年5月19日模拟主责：江城供电公司防汛抢险应急指挥部",
+    "version": "应急评定 V2.0报告日期：2026年5月19日模拟主责：江城供电公司防汛抢险应急指挥部"
+  },
+  "meteorological_information": {
+    "overview": {
+      "meteorological_file_count": null,
+      "meteorological_file_span": null,
+      "meteorological_file_time_start": "2026-05-12T07:45:00",
+      "meteorological_file_time_end": "2026-05-12T17:30:00",
+      "meteorological_file_coverage": [
+        "江城市",
+        "城南低洼地区出现严重城市"
+      ],
+      "meteorological_file_description": "市气象台 / 市防汛抗旱指挥部"
+    },
+    "meteorological_files_info": []
+  },
+  "lighting_points": [],
+  "entities": {
+    "squads": [],
+    "grid_facilities": [],
+    "enterprises": [
+      {
+        "enterprise_id": null,
+        "enterprise_name": "电力安全监察部 / 生产指挥中心文件版本：应急评定 V2.0报告日期：2026年5月19日模拟主责：江城供电公司防汛抢险应急指挥部",
+        "enterprise_type": null,
+        "enterprise_level": null,
+        "responsible_region": null,
+        "location_info": {
+          "name": "江城供电公司防汛抢险应急指挥部",
+          "coordinates": null
+        },
+        "subordinate_squads": {
+          "assess": [],
+          "repair": [],
+          "comm": [],
+          "passage": [],
+          "ensure": [],
+          "lighting": [],
+          "materials": []
+        },
+        "entity_dll": null,
+        "model_name": null,
+        "prepared_resources": {
+          "repair_teams": null,
+          "assess_teams": null,
+          "comm_teams": null,
+          "passage_teams": null,
+          "lighting_teams": null,
+          "ensure_teams": null,
+          "materials_teams": null
+        },
+        "enterprise_des": "灾害期间，江城供电公司防汛抢险应急指挥部统一指挥，紧密围绕“强生命、保主网、护重点、快抢修”的原则开展处置。全公司在5月12日15点30分启动防汛Ⅰ级应急响应，统筹调配生产、安监、营销等各部门资源。灾情发生期间，累计出动应急抢修人员2450人次、抢修车辆420台次、大型移动应急发电车8台、大功率抽水泵30台。通过实施“一点一策”精准防御和“无缝衔接”的疲劳作战，在灾后48小时内实现了全网恢复送电。",
+        "equipment": []
+      }
+    ],
+    "warehouses": [],
+    "comm_stations": [],
+    "users": [],
+    "grid_line": []
+  },
+  "roaddata": {
+    "road_network": [],
+    "road_file_path": null,
+    "road_file_type": null,
+    "road_file_description": null,
+    "road_segments": [],
+    "road_faults": []
+  },
+  "global_env_models": {
+    "comm_environment_model": null,
+    "road_passability_model": null,
+    "equipment_capability_model": null,
+    "personnel_capability_model": null
+  }
+}

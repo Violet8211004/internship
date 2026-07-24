@@ -1,0 +1,144 @@
+{
+  "report_meta": {
+    "report_id": null,
+    "report_name": "江城供电公司“5·12”特大暴雨洪涝灾害电网应急处置与抢修恢复工作报告",
+    "version": "应急评定 V2.0",
+    "compilation_unit": "电力安全监察部 / 生产指挥中心",
+    "report_date": "2026-05-19",
+    "file_number": null,
+    "scenario_id": null,
+    "responsible_unit": "江城供电公司防汛抢险应急指挥部"
+  },
+  "disaster_overview": {
+    "disaster_name": "5·12特大暴雨洪涝",
+    "disaster_type": "暴雨洪涝",
+    "affected_areas": [
+      "江城市"
+    ],
+    "summary": "2026年5月12日至14日，江城市遭遇特大暴雨引发严重洪涝灾害。本次灾害累积降雨量大、内涝退水缓慢、次生滑坡频发，导致江城电网设施受到严重威胁。灾情发生后，江城供电公司迅速进入战时状态，累计出动抢修人员2450人次，全力开展电网防汛阻击战与退水复电攻坚战。截至5月15日18时，所有受损骨干线路及变电站全面恢复运行，实现了“零人身伤亡、主网零事故、重要用户零断电”的总体目标。"
+  },
+  "disaster_development_process": [
+    {
+      "phase_name": "阶段一：初期积水",
+      "time_range": "5月12日 08:00 - 15:00",
+      "start_time": "2026-05-12T08:00:00",
+      "end_time": "2026-05-12T15:00:00",
+      "meteorological_evolution": "全市普降大到暴雨，短时强降雨导致城西、城 南低洼地区出现严重城市内涝，地下管廊水位 快速上升。",
+      "grid_status_evolution": "低洼配电房告急，部分配电网实施主动切电避 险；主网运行基本稳定。"
+    },
+    {
+      "phase_name": "阶段二：高峰洪峰",
+      "time_range": "5月12日 15:00 - 13日 06:00",
+      "start_time": "2026-05-12T15:00:00",
+      "end_time": "2026-05-13T06:00:00",
+      "meteorological_evolution": "江城河出现超警戒水位2.4米的洪峰，山洪暴发 导致城西沿河多处堤防出现管涌与漫堤，洪水 涌入城区。",
+      "grid_status_evolution": "多条骨干输电线路因倒树、滑坡跳闸；110kV城 西变电站四周被洪水包围，主变面临进水威 胁。"
+    },
+    {
+      "phase_name": "阶段三：退水相持",
+      "time_range": "5月13日 06:00 - 14日 18:00",
+      "start_time": "2026-05-13T06:00:00",
+      "end_time": "2026-05-14T18:00:00",
+      "meteorological_evolution": "降雨逐渐减弱，江城河水位降至警戒线以下， 但部分老旧小区及工业园仍有深度积水。",
+      "grid_status_evolution": "工作重心全面转入“水退、人进、电通”，集 中力量开展设备清洗烘干、绝缘试验与分流复 电。"
+    }
+  ],
+  "grid_impact": {
+    "main_grid_facilities": "110kV城西变电站因电缆沟进水、主控室周边积水严重被迫采取临时隔离措施；另有2条110kV输电线 路因山体滑坡导致杆塔基础受损，引发保护跳闸。",
+    "distribution_facilities": "10kV跳闸及被迫停运线路共计32条，断线14处，受淹及受损配电室（箱式变电站）共计58座，倒杆 21基。",
+    "load_impact": "全网最大损失负荷约8.5万千瓦，累计影响停电用户达6.4万户，涉及3个行政区及1个高新技术开发 区。",
+    "damaged_facilities": [],
+    "damaged_lines": [],
+    "user_load_impact": {
+      "max_load_loss": "8.5万千瓦",
+      "affected_users": "6.4万户",
+      "affected_areas": null
+    }
+  },
+  "disaster_disposal_overview": {
+    "emergency_response_level": "防汛Ⅰ级应急响应",
+    "response_start_time": "2026-05-12T15:30:00",
+    "response_end_time": null,
+    "resource_summary": "累计出动应急抢修人员2450人次、抢修车辆420台次、大型移动应急发电车8台、大功率抽水泵30台。",
+    "disposal_summary_statement": "灾害期间，江城供电公司防汛抢险应急指挥部统一指挥，紧密围绕“强生命、保主网、护重点、快抢修”的原则"
+  },
+  "disaster_disposal_details": [
+    {
+      "action_index": 1,
+      "action_title": "城西变电站防汛筑堤与电缆沟抽排任务",
+      "squad_name": "变电运维一班（8人） 联合 变电检修先锋队（15人）",
+      "members_count": 23,
+      "execution_location": "110kV城西变电站",
+      "task_description": "5月12日16:20，城西变电站围墙外洪漫进站。变电运维一班迅速赶赴现场，在变电站大门及主控室门口 紧急堆叠沙袋200余个，架设挡水板。18:40，发现1号电缆沟水位异常上升，检修先锋队火速调配3台大功率潜水泵 进场抽排。小队成员在没膝的洪水中连续作业5小时，确保了主变压器及高压室未受洪水侵入。5月12日23:15，站内 积水彻底排空，设备绝缘试验合格，变电站始终保持安全运行，未发生全站停电事故。",
+      "restoration_timestamp": "2026-05-12T23:15:00"
+    },
+    {
+      "action_index": 2,
+      "action_title": "10kV高桥线山洪断线紧急抢修与复电",
+      "squad_name": "输配电抢修二队（22人）",
+      "members_count": 22,
+      "execution_location": "城西区大桥村山区段（10kV高桥线#015至#018杆）",
+      "task_description": "5月13日00:30，10kV高桥线因山洪引发滑坡导致#016杆倒杆、导线断裂，造成周边3个村落及1家乡镇卫 生院供电中断。抢修二队连夜冒雨徒步挺进山区，于01:45到达现场。在照明灯具配合下，抢修队员克服泥泞山路滑 坡风险，进行基础清理、立杆组塔、重新拉线挂线。5月13日04:15，新杆塔组立完成并成功接线，经校相及绝缘测 试无误后，正式恢复10kV高桥线全线送电，卫生院及群众在黑夜中重新迎来光明。",
+      "restoration_timestamp": "2026-05-13T04:15:00"
+    },
+    {
+      "action_index": 3,
+      "action_title": "市第一人民医院（重症保障点）应急电源保障",
+      "squad_name": "营销供电服务队（6人）",
+      "members_count": 6,
+      "execution_location": "市第一人民医院城西分院",
+      "task_description": "5月12日15:45，因市医院外部10kV公用线路受淹跳闸，医院启用备用自备发电机。为防止医院自备发电 机因长时间运转故障导致重症监护室失电，营销供电服务队于16:10将1台500千瓦大型应急发电车开至医院总配电房 外。服务队用时30分钟完成双电源切换箱的电缆敷设与接线。16:40，应急发电车顺利与医院重要负荷并网热备用， 直至13日10:20市电双回路抢修成功后方才退出，期间提供持续稳定的电力后盾。",
+      "restoration_timestamp": null
+    }
+  ],
+  "shortcomings_and_suggestions": [
+    {
+      "serial_number": 1,
+      "core_issue": "部分低洼配电设施防淹标准偏低",
+      "factual_description": "城西部分老旧小区的地下配电室防水挡板高度仅为50cm，面对本次极端内涝时仍有漏水风险。",
+      "improvement_suggestion": "全面开展低洼配电室防汛改造，将核心区域防淹挡板统一提升至80cm以上，并加装自动排水泵。"
+    },
+    {
+      "serial_number": 2,
+      "core_issue": "应急物资分布式仓储布局有待优化",
+      "factual_description": "由于城西大桥塌方，部分抢修所需的绝缘导线和金具从中心库运出时受阻。",
+      "improvement_suggestion": "在易受灾、偏远山区等供电所提前常态化预置高频抢修物资与工器具，缩短灾时运输半径。"
+    }
+  ],
+  "meteorological_warning_info": {
+    "agency_source": "市气象台 / 市防汛抗旱指挥部",
+    "coverage_areas": [
+      "江城市"
+    ],
+    "warning_nodes": [
+      {
+        "time": "2026-05-12T07:45:00",
+        "warning_type": "暴雨黄色",
+        "intensity_level": "黄色",
+        "grid_linkage_action": "发布 暴雨黄色预警信号 启动防汛蓝色预警，全员取消休假，对变电站防汛沙 袋进行就位检查。",
+        "agency_source": "市气象台"
+      },
+      {
+        "time": "2026-05-12T11:00:00",
+        "warning_type": "暴雨橙色",
+        "intensity_level": "橙色",
+        "grid_linkage_action": "升级发布 暴雨橙色预警信号 启动防汛Ⅲ级应急响应，集结抢修队伍，发电车进驻重 要用户现场看守。",
+        "agency_source": "市气象台"
+      },
+      {
+        "time": "2026-05-12T15:00:00",
+        "warning_type": "暴雨红色",
+        "intensity_level": "红色",
+        "grid_linkage_action": "发布最高级别 暴雨红色预警信号 15:30立即启动防汛Ⅰ级应急响应。领导班子进驻生产 指挥中心24小时值守。",
+        "agency_source": "市气象台"
+      },
+      {
+        "time": "2026-05-12T17:30:00",
+        "warning_type": "超警戒水位",
+        "intensity_level": null,
+        "grid_linkage_action": "发布 江城河超警戒水位告警 对沿河低洼区配电网实施精准的主动拉闸避险，严防 发生触电事故。",
+        "agency_source": "市防汛抗旱指挥部"
+      }
+    ]
+  }
+}

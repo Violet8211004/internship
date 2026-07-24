@@ -1,0 +1,141 @@
+{
+  "report_meta": {
+    "report_id": "SGCC-R-0001",
+    "facility_id": null,
+    "coordinate": null,
+    "equipment_number": null,
+    "structure_info": {
+      "grid_type": "变电站",
+      "power_capacity": "8.5万千瓦"
+    },
+    "time_period": "2022年9月1日至2022年9月10日",
+    "rescue_operations": [
+      {
+        "operation_time": "2022年9月1日",
+        "rescue_area": "临江市",
+        "rescue_team": "临江供电所",
+        "rescue_location": "临江市某变电站"
+      },
+      {
+        "operation_time": "2022年9月2日",
+        "rescue_area": "临江市",
+        "rescue_team": "临江供电所",
+        "rescue_location": "临江市某变电站"
+      }
+    ],
+    "response_status": "已全面启动",
+    "response_reason": null
+  },
+  "disaster_overview": {
+    "事件概述": {
+      "时间": "2026年7月",
+      "地点": "临江市",
+      "影响范围": "多条10kV线路跳闸、1座110kV变电站受影响",
+      "原因": "强对流暴雨",
+      "措施": "启动Ⅲ级应急响应,累计出动抢修人员126人次、车辆28台次,应急发电车2台"
+    }
+  },
+  "disaster_development_process": {
+    "event_date": "2022-08-08",
+    "event_time": "08:30",
+    "incident_type": "故障",
+    "location": "变电站",
+    "description": "发现故障；09:10完成隔离；10:00抢修队到达；12:30完成故障定位；15:40恢复主干线路；18:20全部恢复供电。"
+  },
+  "grid_impact": {
+    "report_id": "grid_damage_report",
+    "facility_id": "grid_damage_facility",
+    "date": "2022-09-15T14:00:00Z",
+    "location": "电网受损情况",
+    "damage_details": [
+      {
+        "line_number": 5,
+        "damaged_length": 7,
+        "damaged_width": 7,
+        "number_of_fences": 7,
+        "number_of_breaks": 7,
+        "number_of_towers": 7,
+        "number_of_transformers": 7
+      },
+      {
+        "line_number": 7,
+        "damaged_length": 3,
+        "damaged_width": 3,
+        "number_of_fences": 3,
+        "number_of_breaks": 3,
+        "number_of_towers": 3,
+        "number_of_transformers": 3
+      },
+      {
+        "line_number": 4,
+        "damaged_length": 1,
+        "damaged_width": 1,
+        "number_of_fences": 1,
+        "number_of_breaks": 1,
+        "number_of_towers": 1,
+        "number_of_transformers": 1
+      }
+    ]
+  },
+  "disaster_disposal_overview": {
+    "report_id": "应急响应",
+    "facility_id": "电网应急指挥部办公室",
+    "coordinating_unit": "生产、运检、营销、调控等部门",
+    "time": "2022-09-10T10:00:00",
+    "reason": "现场勘查、负荷转供、应急发电保障",
+    "issue": "无"
+  },
+  "disaster_disposal_details": {
+    "report_id": "12345",
+    "facility_id": "ABC123",
+    "action_sequence": [
+      "清理倒树与异物",
+      "更换导线、绝缘子及金具",
+      "开展耐压及绝缘试验",
+      "恢复送电"
+    ],
+    "equipment_details": {
+      "线路": [
+        {
+          "name": "A路",
+          "type": "架空线路"
+        },
+        {
+          "name": "B路",
+          "type": "电缆线路"
+        }
+      ],
+      "杆塔": [
+        {
+          "name": "A杆",
+          "height": "10m"
+        },
+        {
+          "name": "B杆",
+          "height": "15m"
+        }
+      ]
+    },
+    "notes": "无"
+  },
+  "shortcomings_and_suggestions": {
+    "恢复时间": "18:20",
+    "事件类型": "全部送电",
+    "停电范围": "",
+    "影响用户数量": "无人员伤亡"
+  },
+  "meteorological_warning_info": {
+    "问题": {
+      "描述": "山区物资运输效率偏低，局部通信覆盖不足。",
+      "地点": "山区",
+      "时间": "无"
+    },
+    "建议": {
+      "措施": [
+        "优化应急物资布点",
+        "加强无人机巡检与在线监测"
+      ],
+      "备注": ""
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "report_meta": {
+    "report_id": "null",
+    "facility_id": "null",
+    "date": "2008-05-30T00:00:00Z",
+    "content": {
+      "time_unit": "ISO 8601",
+      "time_format": "%Y-%m-%d %H:%M:%S"
+    },
+    "reason": "无",
+    "issue": "无",
+    "solution": "无",
+    "location": "无",
+    "equipment": {
+      "facility_id": "null",
+      "equipment_id": "null",
+      "name": "null",
+      "type": "null",
+      "status": "null",
+      "capacity": "null",
+      "power": "null",
+      "temperature": "null",
+      "humidity": "null",
+      "wind_speed": "null",
+      "wind_direction": "null",
+      "latitude": "null",
+      "longitude": "null",
+      "altitude": "null",
+      "coordinates": "null"
+    }
+  },
+  "disaster_overview": {
+    "report_id": "null",
+    "facility_id": "null",
+    "date": "2008-05-12T14:28:00Z",
+    "location": {
+      "name": "四川省汶川县",
+      "latitude": "北纬30°58′",
+      "longitude": "东经103°28′"
+    },
+    "time": "2008-05-12T14:28:00Z",
+    "status": "已恢复供电",
+    "cause": "地震灾害",
+    "response_time": "3000多名抢修人员在震后15分钟内到达现场",
+    "recovery_rate": "创造了震后快速大面积恢复供电的奇迹",
+    "affected_area": [
+      {
+        "name": "四川省汶川县",
+        "population": "约244.22万"
+      }
+    ]
+  },
+  "disaster_development_process": {
+    "report_id": "null",
+    "facility_id": "null",
+    "coordinates": null,
+    "time_period": {
+      "start_date": "2008-05-12T00:00:00Z",
+      "end_date": "2008-05-17T00:00:00Z"
+    },
+    "location": {
+      "name": "四川省汶川县",
+      "latitude": "null",
+      "longitude": "null"
+    },
+    "structure": [
+      {
+        "stage": "主震冲击期",
+        "description": "5月12日 14:28 - 5月12日 24:00 | 天气晴好，气温22℃，但地震引发大量山体滑坡和建筑物倒塌，扬尘弥漫，多个城镇交通完全中断。",
+        "details": {
+          "weather": "天气晴好，气温22℃，但地震引发大量山体滑坡和建筑物倒塌，扬尘弥漫，多个城镇交通完全中断。",
+          "event": "主震冲击期"
+        }
+      },
+      {
+        "stage": "紧急抢险与次生灾害期",
+        "description": "5月13日 - 5月17日 | 主震后发生6级以上余震5次，最大余震6.4级。灾区出现降雨，部分区域发生泥石流和堰塞湖。",
+        "details": {
+          "events": [
+            "主震冲击期",
+            "6级以上余震5次"
+          ],
+          "event_description": "主震冲击期和6级以上余震5次"
+        }
+      },
+      {
+        "stage": "全面恢复期",
+        "description": "5月18日 - 5月25日 | 余震频次逐渐降低，天气以多云为主，有利于抢修作业。",
+        "details": {
+          "weather": "天气以多云为主，有利于抢修作业。",
+          "event": "全面恢复期"
+        }
+      }
+    ]
+  },
+  "disaster_disposal_overview": {
+    "report_id": "无",
+    "facility_id": "无",
+    "date": "2021-05-25T00:00:00Z",
+    "time": "2021-05-25T00:00:00Z",
+    "location": {
+      "name": "四川",
+      "code": "川"
+    },
+    "number_of_people": 332.64,
+    "equipment_number": 1108,
+    "coordinate": {
+      "latitude": "-36.89999999999999",
+      "longitude": "105.21666666666667"
+    }
+  },
+  "disaster_disposal_details": {
+    "report_id": "2022-05-19",
+    "facility_id": "220kV变电站",
+    "coordinates": {
+      "latitude": "30.9123",
+      "longitude": "-105.8345"
+    },
+    "date": "2022-05-19T00:00:00Z",
+    "time": "00:00:00Z",
+    "location": {
+      "name": "都江堰市",
+      "address": "四川省成都市都江堰市",
+      "timezone": "Asia/Shanghai"
+    },
+    "description": "都江堰220kV变电站抢修与城区应急供电恢复任务",
+    "action": [
+      {
+        "id": "1",
+        "type": "疏散",
+        "details": "执行小队：成都电业局变电检修中心(60人)联合省电力公司抢修突击队(120人)"
+      },
+      {
+        "id": "2",
+        "type": "修复",
+        "details": "执行小队：绵阳电业局北川供电局(18人)联合绵阳抢修支援队(60人)"
+      }
+    ],
+    "result": [
+      {
+        "id": "1",
+        "type": "完成",
+        "details": "5月12日晚，都江堰市电力设施遭受严重损毁，220kV变电站设备多处移位、母线断裂，城区配电网大面积瘫痪。成都电业局变电检修中心和省电力公司抢修突击队180人在震后4小时内抵达都江堰。抢修队员在余震不断的危险环境中，首先对220kV变电站主变压器进行复位加固，更换断裂的支柱绝缘子和母线。同时，另一组队员在城区架设临时供电线路，优先为灾民安置点、临时医疗点和应急指挥中心供电。5月13日晚，都江堰市区重点区域恢复供电。5月15日，城区主网架基本恢复，为大规模救援行动提供了关键电力保障。",
+        "status": "已完成"
+      },
+      {
+        "id": "2",
+        "type": "完成",
+        "details": "5月12日地震中，北川县城遭受毁灭性破坏，县城建筑物大面积倒塌，供电设施几乎全部损毁。北川供电局在自身遭受重大人员伤亡的情况下（多名职工遇难和失踪），幸存的18名电力职工忍着失去亲人和同事的悲痛，在震后第一时间投入抢修。由于县城损毁极其严重，短期内无法恢复原有供电网络，抢修队采用'先通后建'策略——利用应急发电车为救援指挥中心、临时医疗点和灾民安置点提供临时电源，同时架设临时低压线路。至5月18日，县城主要救援场所和安置点全部实现临时供电，为北川灾后救援工作提供了宝贵的光明和动力支撑。",
+        "status": "已完成"
+      }
+    ]
+  },
+  "shortcomings_and_suggestions": {
+    "不足与建议": {
+      "时间": "2023-09-15",
+      "地点": "中国",
+      "事件类型": "自然灾害",
+      "描述": "本次灾害的实战检验揭示了电网工作中的多个短板，并提出了相应的改进建议。",
+      "关键问题": [
+        {
+          "关键词": "抗震设防标准不足",
+          "内容": "部分建于上世纪的老旧变电站在地震中建筑结构开裂、设备移位严重，暴露了抗震设计的薄弱环节。"
+        },
+        {
+          "关键词": "应急通信保障能力严重不足",
+          "内容": "震后灾区通信大面积瘫痪，抢修现场与指挥中心之间的信息传递极度困难，影响了抢修力量的精准调度。"
+        }
+      ],
+      "措施建议": [
+        {
+          "关键词": "抗震加固改造",
+          "内容": "对不满足现行抗震标准的变电站进行全面抗震加固改造，重点强化主变压器基础、母线支撑结构和建筑物框架的抗震能力。"
+        },
+        {
+          "关键词": "卫星通信设备和无线自组网通信系统",
+          "内容": "为各级应急抢修队伍增配卫星通信设备和无线自组网通信系统，确保在公网瘫痪条件下应急指挥信息畅通。"
+        }
+      ]
+    }
+  },
+  "meteorological_warning_info": {
+    "report_id": "电网应急处置工作报告",
+    "facility_id": "四川省电力公司安全监察部",
+    "coordinate": null,
+    "time_unit": "ISO 8601格式的日期时间",
+    "date": "2008-05-30"
+  }
+}

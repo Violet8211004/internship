@@ -1,0 +1,32 @@
+[
+  {
+    "report": "电力抢修报告_02_四川省电力公司_汶川8.0级特大地震.docx",
+    "parsed": "F:\\internship5.23\\report_extractor\\data\\parsed\\电力抢修报告_02_四川省电力公司_汶川8.0级特大地震_parsed.txt",
+    "label": "F:\\internship5.23\\report_extractor\\data\\outputs\\电力抢修报告_02_四川省电力公司_汶川8.0级特大地震_output.json",
+    "sample_count": 8
+  },
+  {
+    "report": "电力抢修报告_04_国网浙江省电力有限公司台州供电公司_超强台风利奇马.docx",
+    "parsed": "F:\\internship5.23\\report_extractor\\data\\parsed\\电力抢修报告_04_国网浙江省电力有限公司台州供电公司_超强台风利奇马_parsed.txt",
+    "label": "F:\\internship5.23\\report_extractor\\data\\outputs\\电力抢修报告_04_国网浙江省电力有限公司台州供电公司_超强台风利奇马_output.json",
+    "sample_count": 8
+  },
+  {
+    "report": "电力抢修报告_06_甘肃省电力公司甘南供电公司_舟曲特大泥石流.docx",
+    "parsed": "F:\\internship5.23\\report_extractor\\data\\parsed\\电力抢修报告_06_甘肃省电力公司甘南供电公司_舟曲特大泥石流_parsed.txt",
+    "label": "F:\\internship5.23\\report_extractor\\data\\outputs\\电力抢修报告_06_甘肃省电力公司甘南供电公司_舟曲特大泥石流_output.json",
+    "sample_count": 8
+  },
+  {
+    "report": "电力抢修报告_07_云南电网有限责任公司昭通供电局_鲁甸6.5级地震.docx",
+    "parsed": "F:\\internship5.23\\report_extractor\\data\\parsed\\电力抢修报告_07_云南电网有限责任公司昭通供电局_鲁甸6.5级地震_parsed.txt",
+    "label": "F:\\internship5.23\\report_extractor\\data\\outputs\\电力抢修报告_07_云南电网有限责任公司昭通供电局_鲁甸6.5级地震_output.json",
+    "sample_count": 8
+  },
+  {
+    "report": "电力抢修报告_09_国网福建省电力有限公司厦门供电公司_超强台风莫兰蒂.docx",
+    "parsed": "F:\\internship5.23\\report_extractor\\data\\parsed\\电力抢修报告_09_国网福建省电力有限公司厦门供电公司_超强台风莫兰蒂_parsed.txt",
+    "label": "F:\\internship5.23\\report_extractor\\data\\outputs\\电力抢修报告_09_国网福建省电力有限公司厦门供电公司_超强台风莫兰蒂_output.json",
+    "sample_count": 8
+  }
+]

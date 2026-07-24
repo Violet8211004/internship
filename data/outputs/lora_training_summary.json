@@ -1,0 +1,47 @@
+{
+  "task": "5份电力抢修报告 LoRA 微调",
+  "reports_used": [
+    "电力抢修报告_02_四川省电力公司_汶川8.0级特大地震.docx",
+    "电力抢修报告_04_国网浙江省电力有限公司台州供电公司_超强台风利奇马.docx",
+    "电力抢修报告_06_甘肃省电力公司甘南供电公司_舟曲特大泥石流.docx",
+    "电力抢修报告_07_云南电网有限责任公司昭通供电局_鲁甸6.5级地震.docx",
+    "电力抢修报告_09_国网福建省电力有限公司厦门供电公司_超强台风莫兰蒂.docx"
+  ],
+  "training_data": {
+    "jsonl": "data/labels/lora_train.jsonl",
+    "manifest": "data/labels/lora_manifest.json",
+    "total_samples": 40,
+    "samples_per_report": 8
+  },
+  "model": {
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "method": "LoRA (r=8, alpha=16)",
+    "trainable_params": "1,081,344 / 495,114,112 (0.22%)",
+    "adapter_path": "models/lora_report_extractor/adapter_model.safetensors",
+    "adapter_size_mb": 4.15,
+    "epochs": 1,
+    "samples_trained": 12,
+    "final_loss": 2.769,
+    "train_runtime_seconds": 614.9,
+    "device": "cpu"
+  },
+  "code_fixes": [
+    "修复 main.py / time_normalize.py 因 docstring 替换导致的 SyntaxError",
+    "修复 split_sections 误切正文「第一、」导致章节错乱",
+    "修复 parse_docx 表格被追加到文末的问题（按文档顺序解析）",
+    "增强时间轴/预警表格解析、地震/台风灾害类型识别",
+    "修复 prepare_finetune_data.py 的 ModuleNotFoundError"
+  ],
+  "artifacts": {
+    "labels": "data/outputs/电力抢修报告_*_output.json (5份)",
+    "parsed": "data/parsed/电力抢修报告_*_parsed.txt (5份)",
+    "lora_adapter": "models/lora_report_extractor/",
+    "demo_compare": "data/outputs/lora_section_demo.json"
+  },
+  "how_to_reproduce": {
+    "build_dataset": "python scripts/build_lora_dataset.py --input-dir ../1",
+    "train_full": "python scripts/train_lora.py --epochs 2 --max-length 768",
+    "inference_demo": "python scripts/demo_lora_section.py ../1/电力抢修报告_02_....docx --section report_meta"
+  },
+  "note": "当前环境无 GPU，完整 8 章节推理较慢；建议有 GPU 时使用 --epochs 2~3 并在全部 40 条样本上训练以提升 JSON 输出质量。"
+}

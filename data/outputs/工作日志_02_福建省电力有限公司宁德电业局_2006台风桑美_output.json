@@ -1,0 +1,265 @@
+{
+  "document_type": "work_log",
+  "log_meta": {
+    "organization": "福建省电力有限公司宁德电业局",
+    "log_title": "抗击超强台风\"桑美\" · 抢修工作日志",
+    "log_period": "2006年8月10日 — 9月15日",
+    "log_period_start": "2006-08-10",
+    "log_period_end": "2006-09-15",
+    "recording_unit": "宁德电业局生产指挥中心",
+    "duty_officer": null,
+    "log_id": "ND-YJ-2006-003",
+    "security_level": "内部",
+    "recorder": "宁德电业局生产指挥中心值班记录组",
+    "archive_date": "2006-09-20"
+  },
+  "disaster_summary": {
+    "disaster_name": "超强台风\"桑美\"",
+    "disaster_type": "台风",
+    "summary": "2006年8月10日17时25分，超强台风\"桑美\"（Saomai，17级，风速60m/s）在浙江苍南登陆后横扫福鼎全境，在福建境内停留11小时。福鼎市10kV及以下高低压电网几乎全部摧毁——90%以上线路倒杆断杆，仅店下镇一镇倒杆2332根。抢修工作被定性为\"相当于重建一个县级电网\"。全省投入362支抢修队伍、7.9万人次，历时35天，于9月15日全面告捷。",
+    "key_statistics": [
+      {
+        "indicator": "台风中心最大风力",
+        "value": "17级（60m/s）"
+      },
+      {
+        "indicator": "宁德全市停电乡镇",
+        "value": "90个"
+      },
+      {
+        "indicator": "110kV变电站停运",
+        "value": "8座"
+      },
+      {
+        "indicator": "10kV线路跳闸",
+        "value": "239条"
+      },
+      {
+        "indicator": "福鼎沿海倒杆率",
+        "value": "90%以上"
+      },
+      {
+        "indicator": "店下镇一镇倒杆",
+        "value": "2,332根"
+      },
+      {
+        "indicator": "福建电网损失负荷",
+        "value": "17.13万千瓦"
+      },
+      {
+        "indicator": "投入抢修",
+        "value": "362支队伍 · 7.9万人次 · 35天"
+      },
+      {
+        "indicator": "直接经济损失（宁德）",
+        "value": "64亿元"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "phase_index": 1,
+      "phase_name": "8月10日：台风登陆日",
+      "time_range": null,
+      "context_note": null,
+      "entries": [
+        {
+          "entry_index": 1,
+          "timestamp_text": "8月10日 08:00",
+          "timestamp": "2006-08-10T08:00:00",
+          "title": "中央气象台发布台风红色预警",
+          "personnel_deployed": "宁德电业局全员到岗856人",
+          "equipment_deployed": "应急发电车5台就位",
+          "content": "福建省电力公司启动防台防汛红色预警。全省抢修队伍进入集结待命。宁德电业局紧急通知：沿海变电站值守人员加固门窗、检查排水泵。福鼎市供电公司全员到岗。应急发电车进驻福鼎市人民医院和市政府。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 2,
+          "timestamp_text": "8月10日 17:25",
+          "timestamp": "2006-08-10T17:25:00",
+          "title": "台风\"桑美\"正式登陆（17级）",
+          "personnel_deployed": "所有户外人员已撤回室内",
+          "equipment_deployed": null,
+          "content": "台风中心在浙江苍南登陆，距福鼎仅10公里。17时30分起，福鼎全境进入台风眼墙区域——瞬间极大风速超60m/s，暴雨如注。福鼎市供电公司大楼玻璃幕墙被吹碎，部分窗户框架脱落。户外所有电力线路遭受毁灭性强风冲击。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 3,
+          "timestamp_text": "8月10日 17:40-21:00",
+          "timestamp": "2006-08-10T17:40:00",
+          "title": "福鼎电网崩溃 · 首批跳闸数据传回",
+          "personnel_deployed": "调度中心全员在岗",
+          "equipment_deployed": null,
+          "content": "台风登陆后一小时内，调度中心收到的跳闸信号如同雪崩般涌入：10kV线路跳闸239条、35kV变电站停运29座、110kV变电站停运8座。福鼎、柘荣两县全县供电中断。福鼎市人民医院外部双回供电线路全部被台风摧毁，医院自备发电机因进水故障无法启动。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 4,
+          "timestamp_text": "8月10日 19:00",
+          "timestamp": "2006-08-10T19:00:00",
+          "title": "台风眼过境短暂窗口期 · 医院应急保电",
+          "personnel_deployed": "营销部8人",
+          "equipment_deployed": "500kW应急发电车1台",
+          "content": "宁德电业局营销部8人在台风眼过后的短暂窗口期（约40分钟），紧急出动——调运一台500kW应急发电车，在风雨交加中向福鼎市人民医院挺进。沿途倒树和广告牌阻塞道路，队员下车清理路障。19:00抵达医院，用时30分钟完成发电车与手术室和ICU配电系统的接线。发电车并网供电成功。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 5,
+          "timestamp_text": "8月10日 日终小结",
+          "timestamp": "2006-08-10T00:00:00",
+          "title": "日终小结",
+          "personnel_deployed": null,
+          "equipment_deployed": null,
+          "content": "台风\"桑美\"对福鼎电网造成毁灭性打击：10kV及以下电网几乎100%损毁。宁德全市90个乡镇停电。伤亡情况待统计。首夜应急重点：保障医院和指挥中心供电。",
+          "is_daily_summary": true
+        }
+      ]
+    },
+    {
+      "phase_index": 2,
+      "phase_name": "8月11日-14日：灾情评估与紧急部署阶段",
+      "time_range": null,
+      "context_note": null,
+      "entries": [
+        {
+          "entry_index": 1,
+          "timestamp_text": "8月11日 06:00",
+          "timestamp": "2006-08-11T06:00:00",
+          "title": "天亮后首次全面巡查 · 触目惊心的损失",
+          "personnel_deployed": "福鼎市供电公司巡查队120人（徒步）",
+          "equipment_deployed": null,
+          "content": "天刚蒙蒙亮，福鼎市供电公司派出多组巡查队徒步深入城区和乡镇勘查。传回的灾情报告令人震惊：福鼎沿海90%以上电杆倒伏或折断，许多电杆被拦腰断为两截。店下镇——全镇高、低压电杆折断倒地2332根。星火工业园区——一条10根电杆的专用线路，台风过后仅剩2根直立。初步判断：福鼎电网需要的不是\"修复\"，而是\"重建\"。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 2,
+          "timestamp_text": "8月11日 08:00",
+          "timestamp": "2006-08-11T08:00:00",
+          "title": "福建省电力公司发布电网受损评估 · 定性为毁灭性破坏",
+          "personnel_deployed": "首批362支队伍约2010人出发",
+          "equipment_deployed": "应急发电车11辆",
+          "content": "省电力公司发布通报：福鼎电网损毁级别为\"毁灭性破坏\"，抢修工作量相当于重建一个县级电网。全省抢修资源向福鼎倾斜——从福州、厦门、泉州紧急调集首批362支队伍约2010人。厦门供电局抢修队率先出发驰援。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 3,
+          "timestamp_text": "8月12日-14日",
+          "timestamp": "2006-08-12T00:00:00",
+          "title": "全省援军陆续抵达 · 抢修营地建立",
+          "personnel_deployed": "累计抵达约5000人",
+          "equipment_deployed": "抢修车辆800余台、发电车11辆、吊车25台",
+          "content": "来自厦门、福州、泉州、漳州、龙岩、三明等地的抢修队伍陆续抵达福鼎。由于福鼎城区多处仍断水断电，抢修营地设立在福鼎市体育中心——搭建临时帐篷、架设临时供电和供水设施。首批抢修任务下达：优先抢修110kV白琳-秦屿线和恢复福鼎市人民医院周边区域供电。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 4,
+          "timestamp_text": "8月14日 日终小结",
+          "timestamp": "2006-08-14T00:00:00",
+          "title": "日终小结",
+          "personnel_deployed": null,
+          "equipment_deployed": null,
+          "content": "灾情评估完成。福鼎电网重建方案确定：采取\"先高压后低压、先城区后乡镇\"的序列。全省近万名抢修人员正在向福鼎集结。预计重建工期：至少30天。",
+          "is_daily_summary": true
+        }
+      ]
+    },
+    {
+      "phase_index": 3,
+      "phase_name": "8月15日-9月15日：福鼎电网全面重建",
+      "time_range": null,
+      "context_note": null,
+      "entries": [
+        {
+          "entry_index": 1,
+          "timestamp_text": "8月15日-20日",
+          "timestamp": "2006-08-15T00:00:00",
+          "title": "110kV白琳-秦屿线铁塔重建",
+          "personnel_deployed": "超高压公司50人+厦门支援队30人",
+          "equipment_deployed": "便携式绞磨、应急抢修塔3基",
+          "content": "福建省超高压输变电公司50人和厦门供电局支援队30人负责白琳-秦屿线#005-#007塔段。倒塔地点位于山区，道路被倒树和泥石流完全阻塞。80名队员携带便携式绞磨和轻型抢修器材，人工开辟进山通道后徒步进入。在38℃高温下，采用分段组立法逐基重建铁塔。8月18日3基新铁塔组立完成。8月20日线路恢复送电，秦屿镇2万多户居民重新迎来光明。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 2,
+          "timestamp_text": "8月12日-28日",
+          "timestamp": "2006-08-12T00:00:00",
+          "title": "福鼎市店下镇配电网全面重建",
+          "personnel_deployed": "福鼎供电公司120人+12县市支援队850人",
+          "equipment_deployed": "新电杆2332根、导线约80公里",
+          "content": "店下镇是受灾最严重乡镇——2332根电杆需要重新组立，相当于一个小型县城的全部配电网规模。福鼎市供电公司和12个县市支援队近1000人，采取\"分区包干、同步推进\"战术，分为8个抢修片区同时作业。队员们在烈日下开挖杆坑、人工扛运电杆、架设导线，平均每人每天工作14小时。8月28日晚，历时17天，店下镇全面恢复供电。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 3,
+          "timestamp_text": "8月29日-9月14日",
+          "timestamp": "2006-08-29T00:00:00",
+          "title": "宁德全域扫尾 · 逐村逐户恢复",
+          "personnel_deployed": "扫尾阶段在岗约1500人",
+          "equipment_deployed": "移动发电车5辆、船运电杆200根",
+          "content": "福鼎主网和重点乡镇已恢复。最后阶段任务是偏远山区和海岛村庄的低压恢复。部分海岛村庄需乘船运送电杆和发电机。至9月14日，宁德全市除个别交通完全中断的偏远自然村外，其余279个行政村全部恢复用电。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 4,
+          "timestamp_text": "9月15日 18:00",
+          "timestamp": "2006-09-15T18:00:00",
+          "title": "★ 福鼎电网灾后重建全面告捷 ★",
+          "personnel_deployed": null,
+          "equipment_deployed": null,
+          "content": "宁德电业局宣布：福鼎电网灾后重建工程全面告捷！从8月10日至9月15日，历时35天连续奋战，累计投入抢修7.9万人次。一座\"在废墟上重建的县级电网\"重新屹立。当晚，福鼎市区举行简短而隆重的亮灯仪式。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 5,
+          "timestamp_text": "9月15日 日终小结",
+          "timestamp": "2006-09-15T00:00:00",
+          "title": "日终小结",
+          "personnel_deployed": null,
+          "equipment_deployed": null,
+          "content": "福鼎重建完成。35天、7.9万人次——这是中国电力史上规模最大的县级电网灾后重建工程之一。经验：①沿海电网设计风速须提升至可抵御17级台风；②县级\"从零重建\"标准化预案须编制。",
+          "is_daily_summary": true
+        }
+      ]
+    }
+  ],
+  "appendix": {
+    "statistics_summary": [
+      {
+        "indicator": "抢修总历时",
+        "value": "35天（2006.8.10-9.15）"
+      },
+      {
+        "indicator": "累计投入抢修人次",
+        "value": "7.9万人次"
+      },
+      {
+        "indicator": "投入抢修队伍",
+        "value": "362支"
+      },
+      {
+        "indicator": "福鼎店下镇倒杆数",
+        "value": "2,332根"
+      },
+      {
+        "indicator": "恢复行政村用电",
+        "value": "279个"
+      },
+      {
+        "indicator": "投入应急发电车",
+        "value": "11辆"
+      }
+    ],
+    "lessons_learned": [
+      {
+        "serial_number": 1,
+        "issue": "沿海电网防风设计标准不足",
+        "suggestion": "福鼎10kV电杆设计风速35m/s，\"桑美\"瞬时风力超60m/s。须将沿海台风高发区设计风速提升至可抵御17级台风，采用钢管杆替代水泥杆。"
+      },
+      {
+        "serial_number": 2,
+        "issue": "县级电网\"从零重建\"预案缺失",
+        "suggestion": "初期调度效率不高。须编制标准化重建预案，预置应急物资储备类型和数量、抢修力量编组方案和分阶段恢复路径。"
+      }
+    ]
+  }
+}

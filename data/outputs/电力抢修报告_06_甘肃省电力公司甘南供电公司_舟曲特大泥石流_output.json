@@ -1,0 +1,165 @@
+{
+  "scenario_basic_description": {
+    "scenario_id": null,
+    "scenario_name": "甘肃省电力公司甘南供电公司\"8·7\"舟曲特大泥石流灾害电网应急处置与抢修恢复工作报告",
+    "simulation_start_time": "2010-08-07T22:00:00",
+    "simulation_end_time": "2010-08-14T23:59:00",
+    "description": "2010年8月7日深夜，甘肃省甘南藏族自治州舟曲县城突降特大暴雨，引发特大山洪泥石流并形成堰塞湖，县城一半以上区域被淹。灾害导致舟曲全县172个变电台区停运，损失负荷12,100千瓦，涉及停电11,000户。灾情发生后，国家电网公司第一时间成立国网公司、甘肃省电力公司和甘南供电公司三级抢修指挥部。首批40名抢修人员于8月8日凌晨4时30分出发，兰州、白银、定西、天水、陇南等周边供电公司应急队伍陆续驰援，累计投入人力抢修1,147人次。至8月14日，除水淹区域外其余线路全部恢复供电，停电的11,000户中8,375户恢复供电。李克强总理视察灾区时表扬南方电网和国家电网：\"及时把电通到受灾最重的震中乡镇，很了不起。\"",
+    "creation_time": "2010-08-20T00:00:00",
+    "scenario_type": null,
+    "disaster_name": "舟曲特大泥石流",
+    "disaster_type": "泥石流",
+    "disaster_start_time": "2010-08-07T22:00:00",
+    "disaster_end_time": "2010-08-14T23:59:00",
+    "affected_areas": [
+      "甘肃省甘南藏族自治州舟曲县"
+    ],
+    "creator": "甘肃省电力公司安全监察部 / 生产指挥中心",
+    "version": null
+  },
+  "meteorological_information": {
+    "overview": {
+      "meteorological_file_count": null,
+      "meteorological_file_span": null,
+      "meteorological_file_time_start": "2010-08-07T22:00:00",
+      "meteorological_file_time_end": "2010-08-11T00:00:00",
+      "meteorological_file_coverage": [
+        "甘南州",
+        "舟曲县"
+      ],
+      "meteorological_file_description": null
+    },
+    "meteorological_files_info": []
+  },
+  "lighting_points": [],
+  "entities": {
+    "squads": [
+      {
+        "squad_id": null,
+        "squad_name": "舟曲县城三眼峪泥石流掩埋区低压线路重建任务",
+        "squad_type": "抢修小队",
+        "squad_level": null,
+        "squad_affiliation": "甘南供电公司抢修队",
+        "initial_status": null,
+        "location_info": {
+          "name": "舟曲县城三眼峪泥石流冲击区",
+          "coordinates": null
+        },
+        "members_count": 70,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "舟曲县城农村电网115个受损变电台区抢修恢复任务",
+        "squad_type": "抢修小队",
+        "squad_level": null,
+        "squad_affiliation": "甘南供电公司农电部",
+        "initial_status": null,
+        "location_info": {
+          "name": "舟曲县各乡镇115个受损农村变电台区",
+          "coordinates": null
+        },
+        "members_count": 140,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "舟曲县人民医院及灾民安置点应急供电保障任务",
+        "squad_type": "保电小队",
+        "squad_level": null,
+        "squad_affiliation": "甘南供电公司营销部",
+        "initial_status": null,
+        "location_info": {
+          "name": "舟曲县人民医院及县城4个灾民集中安置点",
+          "coordinates": null
+        },
+        "members_count": 15,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      }
+    ],
+    "grid_facilities": [],
+    "enterprises": [
+      {
+        "enterprise_id": null,
+        "enterprise_name": "甘肃省电力公司安全监察部 / 生产指挥中心",
+        "enterprise_type": null,
+        "enterprise_level": null,
+        "responsible_region": null,
+        "location_info": {
+          "name": "甘肃省电力公司舟曲抢险救灾指挥部",
+          "coordinates": null
+        },
+        "subordinate_squads": {
+          "assess": [],
+          "repair": [],
+          "comm": [],
+          "passage": [],
+          "ensure": [],
+          "lighting": [],
+          "materials": []
+        },
+        "entity_dll": null,
+        "model_name": null,
+        "prepared_resources": {
+          "repair_teams": null,
+          "assess_teams": null,
+          "comm_teams": null,
+          "passage_teams": null,
+          "lighting_teams": null,
+          "ensure_teams": null,
+          "materials_teams": null
+        },
+        "enterprise_des": "泥石流发生后，国家电网公司第一时间成立国网公司、甘肃省电力公司和甘南供电公司三级抢修指挥部。",
+        "equipment": []
+      }
+    ],
+    "warehouses": [],
+    "comm_stations": [],
+    "users": [],
+    "grid_line": []
+  },
+  "roaddata": {
+    "road_network": [],
+    "road_file_path": null,
+    "road_file_type": null,
+    "road_file_description": null,
+    "road_segments": [],
+    "road_faults": []
+  },
+  "global_env_models": {
+    "comm_environment_model": null,
+    "road_passability_model": null,
+    "equipment_capability_model": null,
+    "personnel_capability_model": null
+  }
+}

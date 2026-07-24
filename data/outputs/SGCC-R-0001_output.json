@@ -1,0 +1,45 @@
+{
+  "report_meta": {
+    "report_id": null,
+    "report_name": "临江市供电公司电网应急处置与抢修恢复工作报告报告编号：SGCC-R-0001",
+    "version": null,
+    "compilation_unit": null,
+    "report_date": null,
+    "file_number": null,
+    "scenario_id": null,
+    "responsible_unit": null
+  },
+  "disaster_overview": {
+    "disaster_name": "特大暴雨洪涝",
+    "disaster_type": "暴雨洪涝",
+    "affected_areas": [
+      "临江市"
+    ],
+    "summary": "事件概述2026年7月，临江市遭遇强对流暴雨，造成多条10kV线路跳闸、1座110kV变电站受影响。公司立即启动Ⅲ级应急响应，累计出动抢修人员126人次、车辆28台次，应急发电车2台。2026年7月，临江市遭遇强对流暴雨，造成多条10kV线路跳闸、1座110kV变电站受影响。公司立即启动Ⅲ级应急响应，累计出动抢修人员126人次、车辆28台次，应急发电车2台。2026年7月，临江市遭遇强对流暴雨，造成多条10kV线路跳闸、1座110kV变电站受影响。公司立即启动Ⅲ级应急响应，累计出动抢修人员126人次、车辆28台次，应急发电车2台。"
+  },
+  "disaster_development_process": [],
+  "grid_impact": {
+    "main_grid_facilities": null,
+    "distribution_facilities": null,
+    "load_impact": null,
+    "damaged_facilities": [],
+    "damaged_lines": [],
+    "user_load_impact": null
+  },
+  "disaster_disposal_overview": {
+    "emergency_response_level": null,
+    "response_start_time": null,
+    "response_end_time": null,
+    "resource_summary": null,
+    "disposal_summary_statement": "应急响应生产、运检、营销、调控等部门联合开展现场勘查、负荷转供、应急发电保障。"
+  },
+  "disaster_disposal_details": [],
+  "shortcomings_and_suggestions": [],
+  "meteorological_warning_info": {
+    "agency_source": null,
+    "coverage_areas": [
+      "临江市"
+    ],
+    "warning_nodes": []
+  }
+}

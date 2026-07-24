@@ -1,0 +1,607 @@
+{
+  "scenario_basic_description": {
+    "scenario_id": "CZ-YJ-2008-001",
+    "scenario_name": "抗击南方特大低温雨雪冰冻灾害 · 抢修工作日志",
+    "simulation_start_time": "2008-01-13T00:00:00",
+    "simulation_end_time": "2008-02-06T23:59:59",
+    "description": "2008年1月13日起，湖南省遭遇50年一遇特大低温雨雪冰冻灾害。输电线路覆冰厚度普遍达30至60毫米，局部超过100毫米，远超10至15毫米的设计标准。郴州电网遭受毁灭性打击——66条110千伏及以上线路停运，全城连续停水停电达10至12天。全国42万电力抢修大军投入大会战，国家电网从17省调集3万余人驰援湖南。郴州除夕之夜（2月6日零时25分）恢复主网供电。",
+    "creation_time": "2008-02-15T00:00:00",
+    "scenario_type": null,
+    "disaster_name": "南方特大低温雨雪冰冻灾害",
+    "disaster_type": "冰灾",
+    "disaster_start_time": "2008-01-13T00:00:00",
+    "disaster_end_time": "2008-02-06T23:59:59",
+    "affected_areas": [],
+    "creator": "郴州电业局生产指挥中心",
+    "version": null
+  },
+  "meteorological_information": {
+    "overview": {
+      "meteorological_file_count": null,
+      "meteorological_file_span": null,
+      "meteorological_file_time_start": null,
+      "meteorological_file_time_end": null,
+      "meteorological_file_coverage": [],
+      "meteorological_file_description": null
+    },
+    "meteorological_files_info": []
+  },
+  "lighting_points": [],
+  "entities": {
+    "squads": [
+      {
+        "squad_id": null,
+        "squad_name": "省气象台发布道路结冰橙色预警",
+        "squad_type": "通路小队",
+        "squad_level": null,
+        "squad_affiliation": "郴州电业局在岗值班",
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 68,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [
+          {
+            "name": "红外测温仪",
+            "type": null,
+            "unit": "台",
+            "quantity": 12,
+            "model": null,
+            "equipment_category": null
+          }
+        ],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "覆冰加速 · 首次线路跳闸",
+        "squad_type": "抢修小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 12,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [
+          {
+            "name": "工程车",
+            "type": null,
+            "unit": "台",
+            "quantity": 3,
+            "model": null,
+            "equipment_category": null
+          },
+          {
+            "name": "高倍望远镜",
+            "type": null,
+            "unit": "台",
+            "quantity": 4,
+            "model": null,
+            "equipment_category": null
+          }
+        ],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "冻雨持续 · 覆冰普遍超设计值",
+        "squad_type": null,
+        "squad_level": null,
+        "squad_affiliation": "郴州电业局全员取消休假",
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 320,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "省气象台升级暴雪及冰冻橙色预警",
+        "squad_type": "抢修小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 420,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "中国气象局发布南方特大冰冻红色预警 · 启动Ⅰ级响应",
+        "squad_type": null,
+        "squad_level": null,
+        "squad_affiliation": "郴州电业局在岗",
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 560,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "220kV城前岭线第一基铁塔倒塌",
+        "squad_type": "堪灾小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": null,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "覆冰继续加速 · 多线告急",
+        "squad_type": "抢修小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 600,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [
+          {
+            "name": "工程车",
+            "type": null,
+            "unit": "台",
+            "quantity": 80,
+            "model": null,
+            "equipment_category": null
+          },
+          {
+            "name": "吊车",
+            "type": null,
+            "unit": "台",
+            "quantity": 15,
+            "model": null,
+            "equipment_category": null
+          }
+        ],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "220kV城前岭线5基铁塔连续倒塌 · 郴州全城停电",
+        "squad_type": null,
+        "squad_level": null,
+        "squad_affiliation": "郴州电业局全体员工在岗",
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": null,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "全城停电第一天 · 紧急保医疗机构",
+        "squad_type": "保电小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 12,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "长沙发电车突破冰封道路驰援",
+        "squad_type": "通路小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 18,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [
+          {
+            "name": "1000kW发电车",
+            "type": null,
+            "unit": "台",
+            "quantity": 1,
+            "model": null,
+            "equipment_category": null
+          },
+          {
+            "name": "电缆",
+            "type": null,
+            "unit": "米",
+            "quantity": 500,
+            "model": null,
+            "equipment_category": null
+          }
+        ],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "三台发电车成功保障市一医院",
+        "squad_type": "保电小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 30,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "国务院发布大面积停电应急响应令 · 全国大会战启动",
+        "squad_type": "抢修小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": null,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "第一批外省援湘队伍抵达郴州",
+        "squad_type": "抢修小队",
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 200,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "500kV江城线（郴州段）铁塔重建",
+        "squad_type": null,
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 800,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [
+          {
+            "name": "吊车",
+            "type": null,
+            "unit": "台",
+            "quantity": 8,
+            "model": null,
+            "equipment_category": null
+          }
+        ],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "220kV城前岭线铁塔重建",
+        "squad_type": null,
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 200,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [
+          {
+            "name": "导线3.",
+            "type": null,
+            "unit": "公里",
+            "quantity": 2,
+            "model": null,
+            "equipment_category": null
+          }
+        ],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "220kV城前岭线恢复送电",
+        "squad_type": null,
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": null,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "500kV江城线最后冲刺",
+        "squad_type": null,
+        "squad_level": null,
+        "squad_affiliation": null,
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": 1200,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [
+          {
+            "name": "直升机",
+            "type": null,
+            "unit": "架",
+            "quantity": 1,
+            "model": null,
+            "equipment_category": null
+          }
+        ],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      },
+      {
+        "squad_id": null,
+        "squad_name": "★ 郴州主网恢复供电 · 除夕光明 ★",
+        "squad_type": null,
+        "squad_level": null,
+        "squad_affiliation": "郴州电业局全体值班人员",
+        "initial_status": null,
+        "location_info": {
+          "name": null,
+          "coordinates": null
+        },
+        "members_count": null,
+        "members_info": [],
+        "vehicle": null,
+        "vehicle_count": null,
+        "vehicle_init_speed": null,
+        "equipment_inventory_info": [],
+        "material_inventory_info": [],
+        "scheme_id": null,
+        "entity_dll": null,
+        "model_name": null,
+        "behavior_dlls": [],
+        "motivation_dlls": []
+      }
+    ],
+    "grid_facilities": [],
+    "enterprises": [
+      {
+        "enterprise_id": null,
+        "enterprise_name": "湖南省电力公司郴州电业局",
+        "enterprise_type": null,
+        "enterprise_level": null,
+        "responsible_region": null,
+        "location_info": {
+          "name": null,
+          "coordinates": []
+        },
+        "subordinate_squads": {
+          "assess": [],
+          "repair": [],
+          "comm": [],
+          "passage": [],
+          "ensure": [],
+          "lighting": [],
+          "materials": []
+        },
+        "entity_dll": null,
+        "model_name": null,
+        "prepared_resources": {
+          "repair_teams": null,
+          "assess_teams": null,
+          "comm_teams": null,
+          "passage_teams": null,
+          "lighting_teams": null,
+          "ensure_teams": null,
+          "materials_teams": null
+        },
+        "enterprise_des": "2008年1月13日起，湖南省遭遇50年一遇特大低温雨雪冰冻灾害。输电线路覆冰厚度普遍达30至60毫米，局部超过100毫米，远超10至15毫米的设计标准。郴州电网遭受毁灭性打击——66条110千伏及以上线路停运，全城连续停水停电达10至12天。全国42万电力抢修大军投入大会战，国家电网从17省调集3万余人驰援湖南。郴州除夕之夜（2月6日零时25分）恢复主网供电。",
+        "equipment": []
+      }
+    ],
+    "warehouses": [],
+    "comm_stations": [],
+    "users": [],
+    "grid_line": []
+  },
+  "roaddata": {
+    "road_network": [],
+    "road_file_path": null,
+    "road_file_type": null,
+    "road_file_description": null,
+    "road_segments": [],
+    "road_faults": []
+  },
+  "global_env_models": {
+    "comm_environment_model": null,
+    "road_passability_model": null,
+    "equipment_capability_model": null,
+    "personnel_capability_model": null
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "document_type": "work_log",
+  "log_meta": {
+    "organization": "国网浙江省电力有限公司宁波供电公司",
+    "log_title": "抗击台风\"菲特\"百年一遇城市洪涝 · 抢修工作日志",
+    "log_period": "2013年10月7日 — 10月14日",
+    "log_period_start": "2013-10-07",
+    "log_period_end": "2013-10-14",
+    "recording_unit": "宁波供电公司生产指挥中心",
+    "duty_officer": null,
+    "log_id": "NB-YJ-2013-005",
+    "security_level": "内部",
+    "recorder": "宁波供电公司生产指挥中心值班记录组",
+    "archive_date": "2013-10-20"
+  },
+  "disaster_summary": {
+    "disaster_name": "台风\"菲特\"百年一遇城市洪涝",
+    "disaster_type": "台风",
+    "summary": "2013年10月7日凌晨，强台风\"菲特\"在福建登陆，台风带来的特大暴雨导致浙江余姚遭遇百年一遇城市洪涝——70%以上城区被水淹没，83万人受灾。余姚全市173条10千伏线路全部停运，101座配电房进水被淹。浙江全省从9个地市调集4900余人驰援。至10月12日全部173条10kV线路恢复，至10月14日79个进水小区恢复供电。",
+    "key_statistics": [
+      {
+        "indicator": "余姚24小时降雨量",
+        "value": "501毫米（百年一遇）"
+      },
+      {
+        "indicator": "城区受淹比例",
+        "value": "70%以上"
+      },
+      {
+        "indicator": "10kV线路全部停运",
+        "value": "173条"
+      },
+      {
+        "indicator": "配电房进水",
+        "value": "146座（余姚占101座）"
+      },
+      {
+        "indicator": "积水变电站",
+        "value": "22座"
+      },
+      {
+        "indicator": "停电用户",
+        "value": "全省55.14万户"
+      },
+      {
+        "indicator": "救灾总投入",
+        "value": "4900余人 · 近100辆发电车"
+      }
+    ]
+  },
+  "phases": [
+    {
+      "phase_index": 1,
+      "phase_name": "第一阶段：洪涝爆发与紧急响应",
+      "time_range": null,
+      "context_note": null,
+      "entries": [
+        {
+          "entry_index": 1,
+          "timestamp_text": "10月6日 18:00",
+          "timestamp": "2013-10-06T18:00:00",
+          "title": "台风红色预警 · 全省进入临战状态",
+          "personnel_deployed": "全省抢修队伍进入待命",
+          "equipment_deployed": "沿海发电车进驻重点场所",
+          "content": "中央气象台对\"菲特\"发布台风红色预警。国网浙江省电力公司启动防台Ⅰ级预警。宁波供电公司通知：各变电站和配电房检查防水挡板和排水泵。余姚市供电公司启动防汛预案。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 2,
+          "timestamp_text": "10月7日 01:15",
+          "timestamp": "2013-10-07T01:15:00",
+          "title": "台风登陆 · 特大暴雨开始",
+          "personnel_deployed": null,
+          "equipment_deployed": null,
+          "content": "台风\"菲特\"在福建福鼎登陆。浙江全省普降特大暴雨——余姚24小时降雨量达501毫米，为百年一遇。余姚市城区水位开始快速上涨。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 3,
+          "timestamp_text": "10月7日 08:00-18:00",
+          "timestamp": "2013-10-07T08:00:00",
+          "title": "余姚城区70%被淹 · 电网大面积崩溃",
+          "personnel_deployed": "宁波供电公司全员到岗",
+          "equipment_deployed": null,
+          "content": "凌晨至上午，余姚城区积水迅速蔓延——70%以上城区被水淹没，积水最深处超过2米。电力设施大面积进水：10kV线路173条全部跳闸停运；小区配电房被水倒灌。宁波全市22座变电站出现积水，146座配电房进水（余姚独占101座）。余姚全市陷入停电和通信中断状态。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 4,
+          "timestamp_text": "10月7日 全天",
+          "timestamp": "2013-10-07T00:00:00",
+          "title": "余姚火车站停电 · 大量旅客滞留",
+          "personnel_deployed": "宁波供电公司营销部8人组成突击队",
+          "equipment_deployed": "400kW应急发电车1台",
+          "content": "余姚火车站因配电房被淹导致信号系统、售票系统和照明全部停运，大量旅客滞留站内。由于全城道路被淹，抢修车辆无法进入火车站区域。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 5,
+          "timestamp_text": "10月7日 日终小结",
+          "timestamp": "2013-10-07T00:00:00",
+          "title": "日终小结",
+          "personnel_deployed": null,
+          "equipment_deployed": null,
+          "content": "余姚遭遇百年一遇洪涝。173条10kV线路全部停运，101座配电房进水。通信大面积中断，传统抢修指挥方式完全失效。全省已紧急启动支援机制。",
+          "is_daily_summary": true
+        }
+      ]
+    },
+    {
+      "phase_index": 2,
+      "phase_name": "第二阶段：积水相持与紧急保电",
+      "time_range": null,
+      "context_note": null,
+      "entries": [
+        {
+          "entry_index": 1,
+          "timestamp_text": "10月8日 凌晨",
+          "timestamp": "2013-10-08T00:00:00",
+          "title": "火车站临时供电抢通",
+          "personnel_deployed": "宁波供电公司8人",
+          "equipment_deployed": "400kW发电车1台、临时电缆200米",
+          "content": "宁波供电公司营销部8人突击队携带400kW应急发电车在洪水中艰难抵达余姚火车站。车站配电房已完全被水淹没，发电车无法通过原有线路供电。队员紧急从发电车直接敷设临时电缆至站台和候车厅关键负荷点——信号系统和应急照明恢复。同时为周边交通指挥中心接通临时电源。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 2,
+          "timestamp_text": "10月8日 全天",
+          "timestamp": "2013-10-08T00:00:00",
+          "title": "余姚水厂停运 · 全市供水中断",
+          "personnel_deployed": "余姚供电公司营销部15人+杭州支援队",
+          "equipment_deployed": "大型发电车3台",
+          "content": "余姚市自来水厂配电房被淹停运，全市83万居民供水中断。同时各供水加压泵站全部停电——即使水厂恢复生产也无法输水到户。抢修策略调整为\"先保命脉\"：集中应急发电车优先保障人民医院、水厂、火车站、通信基站。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 3,
+          "timestamp_text": "10月8日-10日",
+          "timestamp": "2013-10-08T00:00:00",
+          "title": "全省9地市支援力量抵达余姚外围",
+          "personnel_deployed": "4900余人",
+          "equipment_deployed": "近100辆应急发电车",
+          "content": "由于余姚城区积水仍未退去、道路不通，来自杭州、绍兴、金华、衢州、嘉兴、湖州、丽水、温州、舟山9个地市的4900余名抢修人员和近100辆发电车陆续抵达余姚外围集结。抢修队伍在城外待命，等待积水退去后进入城区。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 4,
+          "timestamp_text": "10月9日 下午",
+          "timestamp": "2013-10-09T00:00:00",
+          "title": "水厂恢复低压供水",
+          "personnel_deployed": "约40人",
+          "equipment_deployed": "发电车3台",
+          "content": "余姚供电公司和杭州支援队在洪水中涉水到达水厂和高处加压泵站。队员在深水中完成电缆敷设与接线。10月9日下午，水厂恢复低压供水。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 5,
+          "timestamp_text": "10月10日",
+          "timestamp": "2013-10-10T00:00:00",
+          "title": "部分城区恢复供水",
+          "personnel_deployed": null,
+          "equipment_deployed": null,
+          "content": "通过应急发电车为3个关键加压泵站供电，城区部分高层区域恢复管网供水。对于积水未退的居民小区，采取\"先通电、后恢复\"策略——利用应急发电车先恢复2楼以上用户供电。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 6,
+          "timestamp_text": "10月10日 日终小结",
+          "timestamp": "2013-10-10T00:00:00",
+          "title": "日终小结",
+          "personnel_deployed": null,
+          "equipment_deployed": null,
+          "content": "积水仍未完全退去是最大困难。水厂已恢复低压供水。全省4900人支援力量已就位，等待积水退出后全面进入。除余姚101座配电房外，宁波其余进水配电房预计今晚全部抢通。",
+          "is_daily_summary": true
+        }
+      ]
+    },
+    {
+      "phase_index": 3,
+      "phase_name": "第三阶段：退水抢修与全面恢复",
+      "time_range": null,
+      "context_note": null,
+      "entries": [
+        {
+          "entry_index": 1,
+          "timestamp_text": "10月11日-12日",
+          "timestamp": "2013-10-11T00:00:00",
+          "title": "4900人全面进入余姚 · 101座进水配电房同时抢修",
+          "personnel_deployed": "余姚1200人+9地市支援队3700人",
+          "equipment_deployed": "水泵200台、热风机150台",
+          "content": "城区积水大规模退去。4900余名抢修人员全面进入余姚城区及各镇。对101座进水配电房实施\"一对一\"抢修方案：大功率水泵抽排积水和淤泥→高压水枪冲洗设备表面→热风机烘干变压器和开关柜→绝缘测试→更换损坏部件→恢复送电。每个配电房平均耗时12-24小时。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 2,
+          "timestamp_text": "10月12日 下午",
+          "timestamp": "2013-10-12T00:00:00",
+          "title": "余姚全部173条10kV线路恢复送电 · 主电网恢复",
+          "personnel_deployed": null,
+          "equipment_deployed": null,
+          "content": "至10月12日下午，余姚全市173条10kV线路全部恢复送电。主电网恢复。所有可抢修的进水配电房完成清淤和初步修复。余姚火车站全面恢复运营。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 3,
+          "timestamp_text": "10月12日 晚",
+          "timestamp": "2013-10-12T00:00:00",
+          "title": "水厂配电房完成抢修 · 全市恢复正常供水",
+          "personnel_deployed": null,
+          "equipment_deployed": null,
+          "content": "经过数天连续抢修，余姚市水厂配电房完成彻底清淤和设备更换。全市恢复正常供水，结束了83万居民持续5天的断水困境。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 4,
+          "timestamp_text": "10月14日",
+          "timestamp": "2013-10-14T00:00:00",
+          "title": "79个进水小区恢复供电 · 抢修告一段落",
+          "personnel_deployed": "常态化修复阶段保留约1000人",
+          "equipment_deployed": null,
+          "content": "至10月14日，101个进水小区中79个小区配电房通过绝缘测试恢复供电。余下22个小区因设备损毁严重需要更换整台变压器或开关柜，备品正从省内各地紧急调运中。余姚电力抢修大规模行动告一段落，转入常态化修复阶段。",
+          "is_daily_summary": false
+        },
+        {
+          "entry_index": 5,
+          "timestamp_text": "10月14日 日终小结",
+          "timestamp": "2013-10-14T00:00:00",
+          "title": "日终小结",
+          "personnel_deployed": null,
+          "equipment_deployed": null,
+          "content": "大规模抢修基本完成。主电网全面恢复，79个小区复电，全市恢复供水。22个待更换设备小区预计一周内全部完成。本次余姚洪涝教训深刻——城市地下配电房防洪规划亟须全面修订。",
+          "is_daily_summary": true
+        }
+      ]
+    }
+  ],
+  "appendix": {
+    "statistics_summary": [
+      {
+        "indicator": "重大抢修历时",
+        "value": "8天（10.7-10.14）"
+      },
+      {
+        "indicator": "全省投入抢修人次",
+        "value": "约1.1万人次"
+      },
+      {
+        "indicator": "驰援地市",
+        "value": "9个"
+      },
+      {
+        "indicator": "应急发电车",
+        "value": "近100辆"
+      },
+      {
+        "indicator": "恢复10kV线路",
+        "value": "173条（100%）"
+      },
+      {
+        "indicator": "恢复进水小区",
+        "value": "79个"
+      }
+    ],
+    "lessons_learned": [
+      {
+        "serial_number": 1,
+        "issue": "城市地下配电房防洪规划缺失",
+        "suggestion": "余姚大量配电房设于地下室，设计时未考虑极端洪涝。需将地下配电房迁移至地面或加装防水密闭门和自动排水系统。"
+      },
+      {
+        "serial_number": 2,
+        "issue": "极端洪涝下应急电源配置不足",
+        "suggestion": "101个小区同时停电，发电车数量远不够。需在易涝城市供电所预置便携式发电机。"
+      }
+    ]
+  }
+}
